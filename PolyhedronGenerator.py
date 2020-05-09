@@ -202,33 +202,18 @@ class PolyCommandExecuteHandler(adsk.core.CommandEventHandler):
                     if ui:
                         ui.messageBox('Custom link should access dmccooey.com/polyhedra')
                         return
-                
-            elif polygroup == 'Platonic Solids':
-                name = inputs.itemById('platonic_select').selectedItem.name
-                link = r'http://dmccooey.com/polyhedra/' + name + '.txt'
-
-            elif polygroup == 'Archimedean Solids':
-                name = inputs.itemById('archimedean_select').selectedItem.name
-                link = r'http://dmccooey.com/polyhedra/' + name + '.txt'
-
-            elif polygroup == 'Catalan Solids':
-                name = inputs.itemById('catalan_select').selectedItem.name
-                link = r'http://dmccooey.com/polyhedra/' + name + '.txt'
-
-            elif polygroup == 'Kepler-Poinsot Solids':
-                name = inputs.itemById('kp_select').selectedItem.name
-                link = r'http://dmccooey.com/polyhedra/' + name + '.txt'
-
             
-            scale = inputs.itemById('scale').value
-
-            makePoly(scale, link)   
+            else:
+                name = inputs.itemById('solid_select').selectedItem.name
+                link = r'http://dmccooey.com/polyhedra/' + name + '.txt'
+            
+            makePoly(link)   
 
         except:
             if ui:
                 ui.messageBox('Failed:\n{}'.format(traceback.format_exc()))
 
-def makePoly(scale, link):
+def makePoly(link):
     try:
         app = adsk.core.Application.get()
         ui  = app.userInterface
