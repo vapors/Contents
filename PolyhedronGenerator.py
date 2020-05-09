@@ -4,6 +4,7 @@ import urllib
 # Global list to keep all event handlers in scope.
 handlers = []
 
+# Dict of polyhedra shapes and their parent grouping
 all_polyhedra = {
     'Platonic Solids': ['Tetrahedron',
                         'Octahedron',
@@ -72,9 +73,9 @@ def run(context):
         # Add the button to the bottom of the panel.
         buttonControl = addInsPanel.controls.addCommand(button)
 
-        ui.messageBox("The Polyhedron Button is located in the Solid -> Create dropdown menu. \n" +
-                    "This AddIn requires an internet connection to grab shape information from dmccooey.com/polyhedra")
-            
+        ui.messageBox("The Polyhedron Button is located in the Solid -> Create dropdown menu.")
+        ui.messageBox("This AddIn requires an internet connection to grab shape information from dmccooey.com/polyhedra")
+                    
     except:
         if ui:
             ui.messageBox('Failed:\n{}'.format(traceback.format_exc()))
@@ -105,7 +106,7 @@ class PolyCommandCreatedEventHandler(adsk.core.CommandCreatedEventHandler):
             #dropdownItems1.add('Versi-Regular Polyhedra', False, '')
             dropdownItems1.add('Custom Link', False, '')
 
-            # Create dropdown list to select a solid
+            # Create dropdown list to select a solid. 
             polyhedronInput = inputs.addDropDownCommandInput('solid_select', 'Select Polyhedron', 1)
             dropdownItems2 = polyhedronInput.listItems
             dropdownItems2.add('Tetrahedron', True, '')
@@ -117,6 +118,9 @@ class PolyCommandCreatedEventHandler(adsk.core.CommandCreatedEventHandler):
             # Create a string input to get the weblink for polyhedron coordinates
             linkInput = inputs.addStringValueInput('link', 'Link', r'http://dmccooey.com/polyhedra/Icosahedron.txt')
             linkInput.isVisible = False
+
+            # Create textbox to give link to website for more polyhedra
+            textInput = inputs.addTextBoxCommandInput('text', 'Link Instructions', 'Browse <a href="http://dmccooey.com/polyhedra">David McCooey\'s polyhedra website</a> for more polyhedra! Select "Custom Link" to input the URL for your shape.', 3, True)
 
             # Connect to the execute event.
             onExecute = PolyCommandExecuteHandler()
@@ -142,15 +146,17 @@ class PolyCommandInputChangedHandler(adsk.core.InputChangedEventHandler):
             ui  = app.userInterface
 
             eventArgs = adsk.core.InputChangedEventArgs.cast(args)
-            
-            # Check the value of the check box.
             changedInput = eventArgs.input
+
+            # Check if the polyhedron grouping input changed
             if changedInput.id == 'polygroup':
+                # Get name of slected grouping
+                group_name = changedInput.selectedItem.name
+                # Get the input controls for custom link and solid select
                 inputs = eventArgs.firingEvent.sender.commandInputs
                 linkInput = inputs.itemById('link')
                 polyhedronInput = inputs.itemById('solid_select')
-                group_name = changedInput.selectedItem.name
-                
+
                 # Change the visibility of the custom link input.
                 if group_name == 'Custom Link':
                     linkInput.isVisible = True
@@ -191,6 +197,8 @@ class PolyCommandExecuteHandler(adsk.core.CommandEventHandler):
             inputs = eventArgs.command.commandInputs
 
             polygroup = inputs.itemById('polygroup').selectedItem.name
+
+            # Check if custom link has been selected
             if polygroup == 'Custom Link':
                 link = inputs.itemById('link').value
 
@@ -198,15 +206,18 @@ class PolyCommandExecuteHandler(adsk.core.CommandEventHandler):
                 if link.endswith('.html'):
                     link = link[:-4] + 'txt'
 
+                # Check if link connects to the correct website
                 if not link.startswith(r'http://dmccooey.com/polyhedra'):
                     if ui:
                         ui.messageBox('Custom link should access dmccooey.com/polyhedra')
                         return
             
+            # If custom name is not selected, build weblink from polyhedron name
             else:
                 name = inputs.itemById('solid_select').selectedItem.name
                 link = r'http://dmccooey.com/polyhedra/' + name + '.txt'
-            
+
+            # send link to function to build the shape 
             makePoly(link)   
 
         except:
@@ -218,6 +229,7 @@ def makePoly(link):
         app = adsk.core.Application.get()
         ui  = app.userInterface
 
+        # Check if link can connect and receive data
         try:
             content = urllib.request.urlopen(link)
             content = [line.decode().strip() for line in content]
@@ -234,6 +246,7 @@ def makePoly(link):
         vertices = []
         faces = []
 
+        # Loop through every line in shape information
         for line in content:
             if line[0] == 'C':
                 C_name, val = line.split(' = ')[:2]
@@ -319,10 +332,10 @@ def makePoly(link):
         # Select all cells in boundary fill operation 
         for cell in bfill_input.bRepCells:
             cell.isSelected = True
-        bfill.add(bfill_input)
+        bfill.add(bfill_input)  # TO DO: remove tools when bfill
 
         """
-        # Create group for all operations
+        # Create timeline group for all operations
         timeline_end = adsk.fusion.Timeline.markerPosition
         timeline = design.timeline.timelineGroups
         timeline.add((timeline_start, timeline_end))
