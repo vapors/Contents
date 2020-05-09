@@ -4,6 +4,48 @@ import urllib
 # Global list to keep all event handlers in scope.
 handlers = []
 
+all_polyhedra = {
+    'Platonic Solids': ['Tetrahedron',
+                        'Octahedron',
+                        'Cube',
+                        'Icosahedron',
+                        'Dodecahedron'],
+    'Archimedean Solids':['TruncatedTetrahedron',
+                        'Cuboctahedron',
+                        'TruncatedOctahedron',
+                        'TruncatedCube',
+                        'Rhombicuboctahedron',
+                        'LsnubCube',
+                        'RsnubCube',
+                        'Icosidodecahedron',
+                        'TruncatedCuboctahedron',
+                        'TruncatedIcosahedron',
+                        'TruncatedDodecahedron',
+                        'Rhombicosidodecahedron',
+                        'LsnubDodecahedron',
+                        'RsnubDodecahedron',
+                        'TruncatedIcosidodecahedron'],
+    'Catalan Solids': ['TriakisTetrahedron',
+                        'RhombicDodecahedron',
+                        'TetrakisHexahedron',
+                        'TriakisOctahedron',
+                        'DeltoidalIcositetrahedron',
+                        'RpentagonalIcositetrahedron',
+                        'LpentagonalIcositetrahedron',
+                        'RhombicTriacontahedron',
+                        'DisdyakisDodecahedron',
+                        'PentakisDodecahedron',
+                        'TriakisIcosahedron',
+                        'DeltoidalHexecontahedron',
+                        'RpentagonalHexecontahedron',
+                        'LpentagonalHexecontahedron',
+                        'DisdyakisTriacontahedron'],
+    'Kepler-Poinsot Solids':['SmallStellatedDodecahedron',
+                        'GreatStellatedDodecahedron',
+                        'GreatDodecahedron',
+                        'GreatIcosahedron']
+}
+
 def run(context):
     ui = None
     try:
@@ -63,72 +105,18 @@ class PolyCommandCreatedEventHandler(adsk.core.CommandCreatedEventHandler):
             #dropdownItems1.add('Versi-Regular Polyhedra', False, '')
             dropdownItems1.add('Custom Link', False, '')
 
-            # Create dropdown list to select from a platonic solid
-            platonicInput = inputs.addDropDownCommandInput('platonic_select', 'Platonic Solid', 1)
-            dropdownItems2 = platonicInput.listItems
+            # Create dropdown list to select a solid
+            polyhedronInput = inputs.addDropDownCommandInput('solid_select', 'Select Polyhedron', 1)
+            dropdownItems2 = polyhedronInput.listItems
             dropdownItems2.add('Tetrahedron', True, '')
             dropdownItems2.add('Octahedron', False, '')
             dropdownItems2.add('Cube', False, '')
             dropdownItems2.add('Icosahedron', False, '')
             dropdownItems2.add('Dodecahedron', False, '')
 
-            # Create dropdown list to select from a archimedean solid
-            archimedeanInput = inputs.addDropDownCommandInput('archimedean_select', 'Archimedean Solid', 1)
-            archimedeanInput.isVisible = False
-            dropdownItems3 = archimedeanInput.listItems
-            dropdownItems3.add('TruncatedTetrahedron', True, '')
-            dropdownItems3.add('Cuboctahedron', False, '')
-            dropdownItems3.add('TruncatedOctahedron', False, '')
-            dropdownItems3.add('TruncatedCube', False, '')
-            dropdownItems3.add('Rhombicuboctahedron', False, '')
-            dropdownItems3.add('LsnubCube', False, '')
-            dropdownItems3.add('RsnubCube', False, '')
-            dropdownItems3.add('Icosidodecahedron', False, '')
-            dropdownItems3.add('TruncatedCuboctahedron', False, '')
-            dropdownItems3.add('TruncatedIcosahedron', False, '')
-            dropdownItems3.add('TruncatedDodecahedron', False, '')
-            dropdownItems3.add('Rhombicosidodecahedron', False, '')
-            dropdownItems3.add('LsnubDodecahedron', False, '')
-            dropdownItems3.add('RsnubDodecahedron', False, '')
-            dropdownItems3.add('TruncatedIcosidodecahedron', False, '')
-
-            # Create dropdown list to select from a catalan solid
-            catalanInput = inputs.addDropDownCommandInput('catalan_select', 'Catalan Solid', 1)
-            catalanInput.isVisible = False
-            dropdownItems4 = catalanInput.listItems
-            dropdownItems4.add('TriakisTetrahedron', True, '')
-            dropdownItems4.add('RhombicDodecahedron', False, '')
-            dropdownItems4.add('TetrakisHexahedron', False, '')
-            dropdownItems4.add('TriakisOctahedron', False, '')
-            dropdownItems4.add('DeltoidalIcositetrahedron', False, '')
-            dropdownItems4.add('RpentagonalIcositetrahedron', False, '')
-            dropdownItems4.add('LpentagonalIcositetrahedron', False, '')
-            dropdownItems4.add('RhombicTriacontahedron', False, '')
-            dropdownItems4.add('DisdyakisDodecahedron', False, '')
-            dropdownItems4.add('PentakisDodecahedron', False, '')
-            dropdownItems4.add('TriakisIcosahedron', False, '')
-            dropdownItems4.add('DeltoidalHexecontahedron', False, '')
-            dropdownItems4.add('RpentagonalHexecontahedron', False, '')
-            dropdownItems4.add('LpentagonalHexecontahedron', False, '')
-            dropdownItems4.add('DisdyakisTriacontahedron', False, '')
-
-            # Create dropdown list to select from a Kepler-Poinsot solid
-            kpInput = inputs.addDropDownCommandInput('kp_select', 'Kepler-Poinsot Solids', 1)
-            kpInput.isVisible = False
-            dropdownItems5 = kpInput.listItems
-            dropdownItems5.add('SmallStellatedDodecahedron', True, '')
-            dropdownItems5.add('GreatStellatedDodecahedron', False, '')
-            dropdownItems5.add('GreatDodecahedron', False, '')
-            dropdownItems5.add('GreatIcosahedron', False, '')
-        
-
             # Create a string input to get the weblink for polyhedron coordinates
             linkInput = inputs.addStringValueInput('link', 'Link', r'http://dmccooey.com/polyhedra/Icosahedron.txt')
             linkInput.isVisible = False
-
-            # Create the value input to get the scale.
-            scale = inputs.addValueInput('scale', 'Scale', 
-                                            '', adsk.core.ValueInput.createByReal(0.75))
 
             # Connect to the execute event.
             onExecute = PolyCommandExecuteHandler()
@@ -160,42 +148,28 @@ class PolyCommandInputChangedHandler(adsk.core.InputChangedEventHandler):
             if changedInput.id == 'polygroup':
                 inputs = eventArgs.firingEvent.sender.commandInputs
                 linkInput = inputs.itemById('link')
-                platonicInput = inputs.itemById('platonic_select')
-                archimedeanInput = inputs.itemById('archimedean_select')
-                kpInput = inputs.itemById('kp_select')
-                catalanInput = inputs.itemById('catalan_select')
+                polyhedronInput = inputs.itemById('solid_select')
+                group_name = changedInput.selectedItem.name
                 
                 # Change the visibility of the custom link input.
-                if changedInput.selectedItem.name == 'Custom Link':
+                if group_name == 'Custom Link':
                     linkInput.isVisible = True
                 else:
                     linkInput.isVisible = False
 
-                # Change the visibility of the platonic select input
-                if changedInput.selectedItem.name == 'Platonic Solids':
-                    platonicInput.isVisible = True
-                else:
-                    platonicInput.isVisible = False
+                # Change the solid select drop down menu for polyhedra grouping
+                if group_name in all_polyhedra.keys():
+                    # Remove all list items from current dropdown
+                    dropdownItems = polyhedronInput.listItems
+                    dropdownItems.clear()
 
-                # Change the visibility of the archimedean select input
-                if changedInput.selectedItem.name == 'Archimedean Solids':
-                    archimedeanInput.isVisible = True
-                else:
-                    archimedeanInput.isVisible = False
+                    # Repopulate dropdown list with new grouping of shapes
+                    for shape in all_polyhedra[group_name]:
+                        dropdownItems.add(shape, False, '')
 
-                # Change the visibility of the catalan select input
-                if changedInput.selectedItem.name == 'Catalan Solids':
-                    catalanInput.isVisible = True
+                    polyhedronInput.isVisible = True
                 else:
-                    catalanInput.isVisible = False
-
-                # Change the visibility of the kepler-poinsot select input
-                if changedInput.selectedItem.name == 'Kepler-Poinsot Solids':
-                    kpInput.isVisible = True
-                else:
-                    kpInput.isVisible = False
-
-                
+                    polyhedronInput.isVisible = False
 
         except:
             if ui:
