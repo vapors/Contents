@@ -120,7 +120,7 @@ class PolyCommandCreatedEventHandler(adsk.core.CommandCreatedEventHandler):
             linkInput.isVisible = False
 
             # Create textbox to give link to website for more polyhedra
-            textInput = inputs.addTextBoxCommandInput('text', 'Link Instructions', 'Browse <a href="http://dmccooey.com/polyhedra">David McCooey\'s polyhedra website</a> for more polyhedra! Select "Custom Link" to input the URL for your shape.', 3, True)
+            textInput = inputs.addTextBoxCommandInput('text', 'Note', 'Select a polyhedron from a grouping   OR   Browse <a href="http://dmccooey.com/polyhedra">David McCooey\'s polyhedra website</a> for more polyhedra! Select "Custom Link" drop down to input the URL for your shape.', 3, True)
 
             # Connect to the execute event.
             onExecute = PolyCommandExecuteHandler()
