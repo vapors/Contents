@@ -172,6 +172,8 @@ class PolyCommandInputChangedHandler(adsk.core.InputChangedEventHandler):
                     # Repopulate dropdown list with new grouping of shapes
                     for shape in all_polyhedra[group_name]:
                         dropdownItems.add(shape, False, '')
+                    # Select the first item from the new populated list
+                    dropdownItems.item(0).isSelected = True
 
                     polyhedronInput.isVisible = True
                 else:
