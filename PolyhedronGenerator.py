@@ -283,7 +283,8 @@ def makePoly(link):
         allOccs = rootComp.occurrences
         transform = adsk.core.Matrix3D.create()  # Not sure what this is for
 
-        timeline_start = adsk.fusion.Timeline.markerPosition
+        timeline = design.timeline
+        timeline_start = timeline.markerPosition
 
         # Create component for polyhedron
         occ1 = allOccs.addNewComponent(transform)
@@ -336,12 +337,9 @@ def makePoly(link):
             cell.isSelected = True
         bfill.add(bfill_input)  # TO DO: remove tools when bfill
 
-        """
         # Create timeline group for all operations
-        timeline_end = adsk.fusion.Timeline.markerPosition
-        timeline = design.timeline.timelineGroups
-        timeline.add((timeline_start, timeline_end))
-        """
+        timeline_end = timeline.markerPosition
+        timeline.timelineGroups.add(timeline_start, timeline_end-1)
 
     except:
         if ui:

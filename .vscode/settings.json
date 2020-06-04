@@ -1,5 +1,5 @@
 {
 	"python.autoComplete.extraPaths":	["C:/Users/enr6/AppData/Roaming/Autodesk/Autodesk Fusion 360/API/Python/defs"],
-	"python.pythonPath":	"C:/Users/enr6/AppData/Local/Autodesk/webdeploy/production/2d2369abebef7185a0bd58a7adec00788a3017dc/Python/python.exe",
+	"python.pythonPath":	"C:/Users/enr6/AppData/Local/Autodesk/webdeploy/production/1f559bb8ae333199306b5c4f1fe680c6eb7ab9e0/Python/python.exe",
 	"python.linting.pylintEnabled":	false
 }
