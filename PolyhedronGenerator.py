@@ -1,5 +1,6 @@
 import adsk.core, adsk.fusion, adsk.cam, traceback
 import urllib
+#from bs4 import BeautifulSoup
 
 # Global list to keep all event handlers in scope.
 handlers = []
@@ -290,6 +291,7 @@ def makePoly(link):
         occ1 = allOccs.addNewComponent(transform)
         subComp1 = occ1.component
         subComp1.name = poly_name
+        subComp1.description = "Add description testtest"
 
         # Get sketches and a base plane
         sketches = subComp1.sketches
@@ -335,7 +337,7 @@ def makePoly(link):
         # Select all cells in boundary fill operation 
         for cell in bfill_input.bRepCells:
             cell.isSelected = True
-        bfill.add(bfill_input)  # TO DO: remove tools when bfill
+        bfill.add(bfill_input) 
 
         # Create timeline group for all operations
         timeline_end = timeline.markerPosition
@@ -345,6 +347,22 @@ def makePoly(link):
         if ui:
             ui.messageBox('Failed:\n{}'.format(traceback.format_exc()))	
 
+    
+    # Put this on hold... need to think about method for showing references
+    """
+    try:
+        # Add pop-up with Reference data to shape authors
+        content = urllib.request.urlopen(r'http://dmccooey.com/polyhedra/Tetrahemihexahedron.html')
+        data = content.read().decode("utf-8")
+        soup = BeautifulSoup(data, 'html.parser')
+        navString = soup.body.find_all(text='References:')[0]
+        refs = navString.parent.parent        
+        refs = [x for x in refs.stipped_strings]
+        ui.messageBox(" ".join(refs))
+        
+    except:
+        pass
+    """
 
 def stop(context):
     try:
