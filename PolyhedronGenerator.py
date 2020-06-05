@@ -1,7 +1,6 @@
 import adsk.core, adsk.fusion, adsk.cam, traceback
 import urllib
 import os
-#from bs4 import BeautifulSoup
 
 # Global list to keep all event handlers in scope.
 handlers = []
@@ -61,7 +60,7 @@ def run(context):
         # Create a button command definition.
         button = cmdDefs.addButtonDefinition('PolyhedronButtonDefId', 
                                                    'Polyhedron Generator', 
-                                                   'Need a tooltip',
+                                                   'Create a polyhedron. Select from included shapes, or browse online for more options.',
                                                    './resources')
         
         # Connect to the command created event.
@@ -103,7 +102,6 @@ class PolyCommandCreatedEventHandler(adsk.core.CommandCreatedEventHandler):
             dropdownItems1.add('Catalan Solids', False, '')
             dropdownItems1.add('Kepler-Poinsot Solids', False, '')
             #dropdownItems1.add('Versi-Regular Polyhedra', False, '')
-            #dropdownItems1.add('Custom Link', False, '')
 
             # Create dropdown list to select a solid. 
             polyhedronInput = inputs.addDropDownCommandInput('solid_select', 'Select Polyhedron', 1)
@@ -122,7 +120,7 @@ class PolyCommandCreatedEventHandler(adsk.core.CommandCreatedEventHandler):
             checkboxInput = inputs.addBoolValueInput('webcheck', 'Custom Weblink', True)
 
             # Create textbox to give link to website for more polyhedra
-            textInput = inputs.addTextBoxCommandInput('text', 'Note', 'Select a polyhedron from a grouping   OR   Browse <a href="http://dmccooey.com/polyhedra">David McCooey\'s polyhedra website</a> for more polyhedra! Select "Custom Link" drop down to input the URL for your shape.', 3, True)
+            textInput = inputs.addTextBoxCommandInput('text', 'Note', 'Select a grouping, then a polyhedron   OR   Check "Custom Weblink" to input a URL for your shape. <br> Browse <a href="http://dmccooey.com/polyhedra"> David McCooey\'s polyhedra website</a> for more polyhedra! ', 3, True)
 
             # Connect to the execute event.
             onExecute = PolyCommandExecuteHandler()
@@ -305,7 +303,6 @@ def makePoly(link):
         occ1 = allOccs.addNewComponent(transform)
         subComp1 = occ1.component
         subComp1.name = poly_name
-        #subComp1.description = "testtest"
 
         # Get sketches and a base plane
         sketches = subComp1.sketches
@@ -360,23 +357,6 @@ def makePoly(link):
     except:
         if ui:
             ui.messageBox('Failed:\n{}'.format(traceback.format_exc()))	
-
-    
-    # Put this on hold... need to think about method for showing references
-    """
-    try:
-        # Add pop-up with Reference data to shape authors
-        content = urllib.request.urlopen(r'http://dmccooey.com/polyhedra/Tetrahemihexahedron.html')
-        data = content.read().decode("utf-8")
-        soup = BeautifulSoup(data, 'html.parser')
-        navString = soup.body.find_all(text='References:')[0]
-        refs = navString.parent.parent        
-        refs = [x for x in refs.stipped_strings]
-        ui.messageBox(" ".join(refs))
-        
-    except:
-        pass
-    """
 
 def stop(context):
     try:
