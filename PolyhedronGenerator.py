@@ -74,9 +74,6 @@ def run(context):
         
         # Add the button to the bottom of the panel.
         buttonControl = addInsPanel.controls.addCommand(button)
-
-        ui.messageBox("The Polyhedron Button is located in the Solid -> Create dropdown menu.")
-        ui.messageBox("This AddIn requires an internet connection to grab shape information from dmccooey.com/polyhedra")
                     
     except:
         if ui:
@@ -106,7 +103,7 @@ class PolyCommandCreatedEventHandler(adsk.core.CommandCreatedEventHandler):
             dropdownItems1.add('Catalan Solids', False, '')
             dropdownItems1.add('Kepler-Poinsot Solids', False, '')
             #dropdownItems1.add('Versi-Regular Polyhedra', False, '')
-            dropdownItems1.add('Custom Link', False, '')
+            #dropdownItems1.add('Custom Link', False, '')
 
             # Create dropdown list to select a solid. 
             polyhedronInput = inputs.addDropDownCommandInput('solid_select', 'Select Polyhedron', 1)
@@ -120,6 +117,9 @@ class PolyCommandCreatedEventHandler(adsk.core.CommandCreatedEventHandler):
             # Create a string input to get the weblink for polyhedron coordinates
             linkInput = inputs.addStringValueInput('link', 'Link', r'http://dmccooey.com/polyhedra/Icosahedron.txt')
             linkInput.isVisible = False
+
+            # Create a bool val input for weblink or included shape
+            checkboxInput = inputs.addBoolValueInput('webcheck', 'Custom Weblink', True)
 
             # Create textbox to give link to website for more polyhedra
             textInput = inputs.addTextBoxCommandInput('text', 'Note', 'Select a polyhedron from a grouping   OR   Browse <a href="http://dmccooey.com/polyhedra">David McCooey\'s polyhedra website</a> for more polyhedra! Select "Custom Link" drop down to input the URL for your shape.', 3, True)
@@ -149,21 +149,28 @@ class PolyCommandInputChangedHandler(adsk.core.InputChangedEventHandler):
 
             eventArgs = adsk.core.InputChangedEventArgs.cast(args)
             changedInput = eventArgs.input
+            inputs = eventArgs.firingEvent.sender.commandInputs
+
+            # Check for custome link checkbox selection changed
+            if changedInput.id == 'webcheck':
+                # If check box is turned on, make visible the custome link input
+                if changedInput.value:
+                    inputs.itemById('link').isVisible = True
+                    inputs.itemById('solid_select').isVisible = False
+                    inputs.itemById('polygroup').isVisible = False
+
+                # If check box is turned off, make visible the drop down menus
+                else:
+                    inputs.itemById('link').isVisible = False
+                    inputs.itemById('solid_select').isVisible = True
+                    inputs.itemById('polygroup').isVisible = True
 
             # Check if the polyhedron grouping input changed
             if changedInput.id == 'polygroup':
                 # Get name of slected grouping
                 group_name = changedInput.selectedItem.name
                 # Get the input controls for custom link and solid select
-                inputs = eventArgs.firingEvent.sender.commandInputs
-                linkInput = inputs.itemById('link')
                 polyhedronInput = inputs.itemById('solid_select')
-
-                # Change the visibility of the custom link input.
-                if group_name == 'Custom Link':
-                    linkInput.isVisible = True
-                else:
-                    linkInput.isVisible = False
 
                 # Change the solid select drop down menu for polyhedra grouping
                 if group_name in all_polyhedra.keys():
@@ -176,10 +183,6 @@ class PolyCommandInputChangedHandler(adsk.core.InputChangedEventHandler):
                         dropdownItems.add(shape, False, '')
                     # Select the first item from the new populated list
                     dropdownItems.item(0).isSelected = True
-
-                    polyhedronInput.isVisible = True
-                else:
-                    polyhedronInput.isVisible = False
 
         except:
             if ui:
@@ -208,10 +211,10 @@ class PolyCommandExecuteHandler(adsk.core.CommandEventHandler):
             # Get the values from the command inputs.
             inputs = eventArgs.command.commandInputs
 
-            polygroup = inputs.itemById('polygroup').selectedItem.name
+            checkbox = inputs.itemById('webcheck').value
 
-            # Check if custom link has been selected
-            if polygroup == 'Custom Link':
+            # Check if custom weblink checkbox is selected
+            if checkbox:
                 link = inputs.itemById('link').value
 
                 # Fix link if html is submitted instead of txt
