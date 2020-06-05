@@ -1,5 +1,6 @@
 import adsk.core, adsk.fusion, adsk.cam, traceback
 import urllib
+import os
 #from bs4 import BeautifulSoup
 
 # Global list to keep all event handlers in scope.
@@ -189,6 +190,14 @@ class PolyCommandInputChangedHandler(adsk.core.InputChangedEventHandler):
 class PolyCommandExecuteHandler(adsk.core.CommandEventHandler):
     def __init__(self):
         super().__init__()
+    @property
+    def shapes_dir(self):
+        try:
+            _resource_dir = os.path.join(os.path.dirname(os.path.realpath(__file__)), 'shapes')
+            return _resource_dir if os.path.isdir(_resource_dir) else ''
+        except:
+            return ''
+    
     def notify(self, args):
         try:
             app = adsk.core.Application.get()
@@ -215,10 +224,10 @@ class PolyCommandExecuteHandler(adsk.core.CommandEventHandler):
                         ui.messageBox('Custom link should access dmccooey.com/polyhedra')
                         return
             
-            # If custom name is not selected, build weblink from polyhedron name
+            # If custom name is not selected, build link to local file in 'shapes' subdir
             else:
                 name = inputs.itemById('solid_select').selectedItem.name
-                link = r'http://dmccooey.com/polyhedra/' + name + '.txt'
+                link = f'file:{self.shapes_dir}\\{name}.txt'
 
             # send link to function to build the shape 
             makePoly(link)   
@@ -235,21 +244,22 @@ def makePoly(link):
         # Check if link can connect and receive data
         try:
             content = urllib.request.urlopen(link)
-            content = [line.decode().strip() for line in content]
-            content = [line for line in content if line is not '']
         except:
             if ui:
-                ui.messageBox('Problem with connecting to web data')
+                ui.messageBox('Problem with connecting to data')
             return
+
+        content = [line.decode().strip() for line in content]
+        content = [line for line in content if line is not '']
 
         # Decode data into lists for constants, vertices, and faces
         poly_name = content.pop(0)
-        constants = {}  # TO DO: Clean up constants with ordered dict
+        constants = {}  # TO DO: Clean up constants with ordered dict?
         c_keys = []
         vertices = []
         faces = []
 
-        # Loop through every line in shape information
+        # Loop through every line in shape information file
         for line in content:
             if line[0] == 'C':
                 C_name, val = line.split(' = ')[:2]
@@ -284,6 +294,7 @@ def makePoly(link):
         allOccs = rootComp.occurrences
         transform = adsk.core.Matrix3D.create()  # Not sure what this is for
 
+        # Get current marker position in timeline, used later for grouping timeline operations
         timeline = design.timeline
         timeline_start = timeline.markerPosition
 
@@ -291,25 +302,25 @@ def makePoly(link):
         occ1 = allOccs.addNewComponent(transform)
         subComp1 = occ1.component
         subComp1.name = poly_name
-        subComp1.description = "Add description testtest"
+        #subComp1.description = "testtest"
 
         # Get sketches and a base plane
         sketches = subComp1.sketches
         xyPlane = rootComp.xYConstructionPlane
 
-        # 
+        # Prepare object collections
         surfaces = adsk.core.ObjectCollection.create()
         profiles_collection = adsk.core.ObjectCollection.create()
         patches = subComp1.features.patchFeatures
 
         # Loop through each face profile to be created from 'faces' list
         for face in faces:
-            # Get new sketch ready to create a profile
+            # Make new sketch to draw a profile for each face
             sketch = sketches.add(xyPlane)
             lines = sketch.sketchCurves.sketchLines
             profiles_collection = adsk.core.ObjectCollection.create()
 
-            # For each pair of verteces in the face, draw a line
+            # Draw a line between each pari of vertices in face
             for i in range(len(face)):
                 point1 = vertices[int(face[i])]
                 point2 = vertices[int(face[i-1])]
@@ -318,19 +329,19 @@ def makePoly(link):
                 lines.addByTwoPoints(adsk.core.Point3D.create(point1[0], point1[1], point1[2]),
                 adsk.core.Point3D.create(point2[0], point2[1], point2[2]))
 
-            # Grab all profiles in the face for creating patch
+            # Get all profiles in the face for creating patch
             for profile in sketch.profiles:
                 profiles_collection.add(profile)
 
-            # Create a surface patch from sketch profiles; creates one face of polyhedron
+            # Create a surface patch from sketch profiles; this creates one face of the polyhedron
             patch_input = patches.createInput(profiles_collection, adsk.fusion.FeatureOperations.NewBodyFeatureOperation)
             patch_feature = patches.add(patch_input)
             patch_feature.bodies.item(0).isLightBulbOn = False
 
-            # Add new patch to the surfaces collection
+            # Add the patch to the surfaces collection
             surfaces.add(patch_feature.bodies[0])
         
-        # Boundary fill on all features to create solid
+        # Boundary fill on all patch features to create solid
         bfill = subComp1.features.boundaryFillFeatures
         bfill_input = bfill.createInput(surfaces, adsk.fusion.FeatureOperations.NewBodyFeatureOperation)
         
