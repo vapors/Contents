@@ -1,0 +1,14 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "id": "PolyhedronGeneratorJSON",
+  "author": "Scott Milich",
+  "description": {
+    "": "Local JSON-based polyhedron generator for testing alongside the original add-in."
+  },
+  "version": "1.0.0",
+  "runOnStartup": false,
+  "main": "PolyhedronGeneratorJSON.py"
+  "editEnabled":  true
+  "supportedOS":  "windows|mac",
+}

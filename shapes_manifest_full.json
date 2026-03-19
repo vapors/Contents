@@ -1,0 +1,5211 @@
+{
+  "categories": {
+    "Platonic Solids": [
+      {
+        "name": "Bilinski's Dodecahedron",
+        "json_file": "BilinskiDodecahedron.json",
+        "txt_file": "BilinskiDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Disdyakis Dodecahedron with radius = 1",
+        "json_file": "BiscribedDisdyakisDodecahedron.json",
+        "txt_file": "BiscribedDisdyakisDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Hexpropello Cube (dextro) with inradius = 1",
+        "json_file": "BiscribedRhexpropelloCube.json",
+        "txt_file": "BiscribedRhexpropelloCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Hexpropello Dodecahedron (dextro) with inradius = 1",
+        "json_file": "BiscribedRhexpropelloDodecahedron.json",
+        "txt_file": "BiscribedRhexpropelloDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed L-Propello R-Pentagonal Icositetrahedron with radius = 1",
+        "json_file": "BiscribedLpropelloRpentagonalIcositetrahedron.json",
+        "txt_file": "BiscribedLpropelloRpentagonalIcositetrahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Orthokis Propello Cube with radius = 1",
+        "json_file": "BiscribedOrthokisPropelloCube.json",
+        "txt_file": "BiscribedOrthokisPropelloCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Orthokis Propello Dodecahedron with radius = 1",
+        "json_file": "BiscribedOrthokisPropelloDodecahedron.json",
+        "txt_file": "BiscribedOrthokisPropelloDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Pentagonal Icositetrahedron (dextro) with radius = 1",
+        "json_file": "BiscribedRpentagonalIcositetrahedron.json",
+        "txt_file": "BiscribedRpentagonalIcositetrahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Pentakis Dodecahedron with radius = 1",
+        "json_file": "BiscribedPentakisDodecahedron.json",
+        "txt_file": "BiscribedPentakisDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Propello Disdyakis Dodecahedron with radius = 1",
+        "json_file": "BiscribedPropelloDisdyakisDodecahedron.json",
+        "txt_file": "BiscribedPropelloDisdyakisDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Propello Dodecahedron with inradius = 1",
+        "json_file": "BiscribedPropelloDodecahedron.json",
+        "txt_file": "BiscribedPropelloDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Propello Icosahedron with radius = 1",
+        "json_file": "BiscribedPropelloIcosahedron.json",
+        "txt_file": "BiscribedPropelloIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Propello Octahedron with radius = 1",
+        "json_file": "BiscribedPropelloOctahedron.json",
+        "txt_file": "BiscribedPropelloOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Propello Pentakis Dodecahedron with radius = 1",
+        "json_file": "BiscribedPropelloPentakisDodecahedron.json",
+        "txt_file": "BiscribedPropelloPentakisDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Propello Tetrahedron with radius = 1",
+        "json_file": "BiscribedPropelloTetrahedron.json",
+        "txt_file": "BiscribedPropelloTetrahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Chamfered Cube with chamfer depth chosen to make all edges of the",
+        "json_file": "ChamferedCube1.json",
+        "txt_file": "ChamferedCube1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Chamfered Dodecahedron with chamfer depth chosen to make all edges",
+        "json_file": "ChamferedDodecahedron1.json",
+        "txt_file": "ChamferedDodecahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Chamfered Icosahedron with chamfer depth chosen to make all edges",
+        "json_file": "ChamferedIcosahedron1.json",
+        "txt_file": "ChamferedIcosahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Chamfered Octahedron with chamfer depth chosen to make all edges",
+        "json_file": "ChamferedOctahedron1.json",
+        "txt_file": "ChamferedOctahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Chamfered Tetrahedron (canonical)",
+        "json_file": "ChamferedTetrahedron3.json",
+        "txt_file": "ChamferedTetrahedron3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Chamfered Tetrahedron with chamfer depth chosen to make all edges",
+        "json_file": "ChamferedTetrahedron1.json",
+        "txt_file": "ChamferedTetrahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Concave Dodecahedron",
+        "json_file": "ConcaveDodecahedron.json",
+        "txt_file": "ConcaveDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Cube-Octahedron Compound (Actual)",
+        "json_file": "CubeOctahedronCompound1.json",
+        "txt_file": "CubeOctahedronCompound1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Cube-Octahedron Toroid",
+        "json_file": "CubeOctahedronToroid.json",
+        "txt_file": "CubeOctahedronToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Ditrigonal Dodecadodecahedron",
+        "json_file": "DitrigonalDodecadodecahedron.json",
+        "txt_file": "DitrigonalDodecadodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dodecadodecahedron",
+        "json_file": "Dodecadodecahedron.json",
+        "txt_file": "Dodecadodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dodecahedron-Icosahedron Compound (Actual)",
+        "json_file": "DodecahedronIcosahedronCompound1.json",
+        "txt_file": "DodecahedronIcosahedronCompound1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 10 [5,0]",
+        "json_file": "DualGeodesicIcosahedron10.json",
+        "txt_file": "DualGeodesicIcosahedron10.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 11 [3,3]",
+        "json_file": "DualGeodesicIcosahedron11.json",
+        "txt_file": "DualGeodesicIcosahedron11.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 12 [4,2]",
+        "json_file": "DualGeodesicIcosahedron12.json",
+        "txt_file": "DualGeodesicIcosahedron12.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 13 [5,1]",
+        "json_file": "DualGeodesicIcosahedron13.json",
+        "txt_file": "DualGeodesicIcosahedron13.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 14 [6,0]",
+        "json_file": "DualGeodesicIcosahedron14.json",
+        "txt_file": "DualGeodesicIcosahedron14.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 15 [4,3]",
+        "json_file": "DualGeodesicIcosahedron15.json",
+        "txt_file": "DualGeodesicIcosahedron15.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 16 [5,2]",
+        "json_file": "DualGeodesicIcosahedron16.json",
+        "txt_file": "DualGeodesicIcosahedron16.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 17 [6,1]",
+        "json_file": "DualGeodesicIcosahedron17.json",
+        "txt_file": "DualGeodesicIcosahedron17.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 18 [4,4]",
+        "json_file": "DualGeodesicIcosahedron18.json",
+        "txt_file": "DualGeodesicIcosahedron18.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 19 [7,0]",
+        "json_file": "DualGeodesicIcosahedron19.json",
+        "txt_file": "DualGeodesicIcosahedron19.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 2 [2,0] (Chamfered Dodecahedron)",
+        "json_file": "DualGeodesicIcosahedron2.json",
+        "txt_file": "DualGeodesicIcosahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 20 [5,3]",
+        "json_file": "DualGeodesicIcosahedron20.json",
+        "txt_file": "DualGeodesicIcosahedron20.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 21 [6,2]",
+        "json_file": "DualGeodesicIcosahedron21.json",
+        "txt_file": "DualGeodesicIcosahedron21.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 22 [7,1]",
+        "json_file": "DualGeodesicIcosahedron22.json",
+        "txt_file": "DualGeodesicIcosahedron22.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 222 [15,15]",
+        "json_file": "DualGeodesicIcosahedron222.json",
+        "txt_file": "DualGeodesicIcosahedron222.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 223 [26,0]",
+        "json_file": "DualGeodesicIcosahedron223.json",
+        "txt_file": "DualGeodesicIcosahedron223.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 23 [5,4]",
+        "json_file": "DualGeodesicIcosahedron23.json",
+        "txt_file": "DualGeodesicIcosahedron23.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 25 [8,0]",
+        "json_file": "DualGeodesicIcosahedron25.json",
+        "txt_file": "DualGeodesicIcosahedron25.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 26 [7,2]",
+        "json_file": "DualGeodesicIcosahedron26.json",
+        "txt_file": "DualGeodesicIcosahedron26.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 27 [8,1]",
+        "json_file": "DualGeodesicIcosahedron27.json",
+        "txt_file": "DualGeodesicIcosahedron27.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 28 [5,5]",
+        "json_file": "DualGeodesicIcosahedron28.json",
+        "txt_file": "DualGeodesicIcosahedron28.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 29 [6,4]",
+        "json_file": "DualGeodesicIcosahedron29.json",
+        "txt_file": "DualGeodesicIcosahedron29.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 30 [7,3]",
+        "json_file": "DualGeodesicIcosahedron30.json",
+        "txt_file": "DualGeodesicIcosahedron30.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 6 [3,1]",
+        "json_file": "DualGeodesicIcosahedron6.json",
+        "txt_file": "DualGeodesicIcosahedron6.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 7 [4,0]",
+        "json_file": "DualGeodesicIcosahedron7.json",
+        "txt_file": "DualGeodesicIcosahedron7.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 8 [3,2]",
+        "json_file": "DualGeodesicIcosahedron8.json",
+        "txt_file": "DualGeodesicIcosahedron8.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 9 [4,1]",
+        "json_file": "DualGeodesicIcosahedron9.json",
+        "txt_file": "DualGeodesicIcosahedron9.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Expanded Cuboctahedron (canonical)",
+        "json_file": "ExpandedCuboctahedron.json",
+        "txt_file": "ExpandedCuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Expanded Icosidodecahedron (canonical)",
+        "json_file": "ExpandedIcosidodecahedron.json",
+        "txt_file": "ExpandedIcosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Expanded Joined Hexpropello Dodecahedron (canonical)",
+        "json_file": "ExpandedJoinedHexpropelloDodecahedron.json",
+        "txt_file": "ExpandedJoinedHexpropelloDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 10 [3,3]",
+        "json_file": "GeodesicCube10.json",
+        "txt_file": "GeodesicCube10.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 11 [4,2]",
+        "json_file": "GeodesicCube11.json",
+        "txt_file": "GeodesicCube11.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 12 [5,0]",
+        "json_file": "GeodesicCube12.json",
+        "txt_file": "GeodesicCube12.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 13 [4,3]",
+        "json_file": "GeodesicCube13.json",
+        "txt_file": "GeodesicCube13.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 14 [5,1]",
+        "json_file": "GeodesicCube14.json",
+        "txt_file": "GeodesicCube14.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 15 [5,2]",
+        "json_file": "GeodesicCube15.json",
+        "txt_file": "GeodesicCube15.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 16 [4,4]",
+        "json_file": "GeodesicCube16.json",
+        "txt_file": "GeodesicCube16.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 17 [5,3]",
+        "json_file": "GeodesicCube17.json",
+        "txt_file": "GeodesicCube17.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 18 [6,0]",
+        "json_file": "GeodesicCube18.json",
+        "txt_file": "GeodesicCube18.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 19 [6,1]",
+        "json_file": "GeodesicCube19.json",
+        "txt_file": "GeodesicCube19.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 2 [2,0] (Deltoidal Icositetrahedron)",
+        "json_file": "GeodesicCube2.json",
+        "txt_file": "GeodesicCube2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 20 [6,2]",
+        "json_file": "GeodesicCube20.json",
+        "txt_file": "GeodesicCube20.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 21 [5,4]",
+        "json_file": "GeodesicCube21.json",
+        "txt_file": "GeodesicCube21.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 22 [6,3]",
+        "json_file": "GeodesicCube22.json",
+        "txt_file": "GeodesicCube22.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 23 [7,0]",
+        "json_file": "GeodesicCube23.json",
+        "txt_file": "GeodesicCube23.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 24 [7,1]",
+        "json_file": "GeodesicCube24.json",
+        "txt_file": "GeodesicCube24.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 25 [5,5]",
+        "json_file": "GeodesicCube25.json",
+        "txt_file": "GeodesicCube25.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 26 [6,4]",
+        "json_file": "GeodesicCube26.json",
+        "txt_file": "GeodesicCube26.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 27 [7,2]",
+        "json_file": "GeodesicCube27.json",
+        "txt_file": "GeodesicCube27.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 28 [7,3]",
+        "json_file": "GeodesicCube28.json",
+        "txt_file": "GeodesicCube28.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 29 [6,5]",
+        "json_file": "GeodesicCube29.json",
+        "txt_file": "GeodesicCube29.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 3 [2,1] (Propello Cube)",
+        "json_file": "GeodesicCube3.json",
+        "txt_file": "GeodesicCube3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 30 [8,0]",
+        "json_file": "GeodesicCube30.json",
+        "txt_file": "GeodesicCube30.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 4 [2,2]",
+        "json_file": "GeodesicCube4.json",
+        "txt_file": "GeodesicCube4.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 5 [3,0]",
+        "json_file": "GeodesicCube5.json",
+        "txt_file": "GeodesicCube5.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 6 [3,1]",
+        "json_file": "GeodesicCube6.json",
+        "txt_file": "GeodesicCube6.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 690 [41,0]",
+        "json_file": "GeodesicCube690.json",
+        "txt_file": "GeodesicCube690.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 693 [29,29]",
+        "json_file": "GeodesicCube693.json",
+        "txt_file": "GeodesicCube693.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 8 [4,0]",
+        "json_file": "GeodesicCube8.json",
+        "txt_file": "GeodesicCube8.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 9 [4,1]",
+        "json_file": "GeodesicCube9.json",
+        "txt_file": "GeodesicCube9.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 1 [1,1] (Pentakis Dodecahedron)",
+        "json_file": "GeodesicIcosahedron1.json",
+        "txt_file": "GeodesicIcosahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 10 [5,0]",
+        "json_file": "GeodesicIcosahedron10.json",
+        "txt_file": "GeodesicIcosahedron10.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 11 [3,3]",
+        "json_file": "GeodesicIcosahedron11.json",
+        "txt_file": "GeodesicIcosahedron11.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 12 [4,2]",
+        "json_file": "GeodesicIcosahedron12.json",
+        "txt_file": "GeodesicIcosahedron12.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 13 [5,1]",
+        "json_file": "GeodesicIcosahedron13.json",
+        "txt_file": "GeodesicIcosahedron13.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 14 [6,0]",
+        "json_file": "GeodesicIcosahedron14.json",
+        "txt_file": "GeodesicIcosahedron14.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 15 [4,3]",
+        "json_file": "GeodesicIcosahedron15.json",
+        "txt_file": "GeodesicIcosahedron15.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 16 [5,2]",
+        "json_file": "GeodesicIcosahedron16.json",
+        "txt_file": "GeodesicIcosahedron16.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 17 [6,1]",
+        "json_file": "GeodesicIcosahedron17.json",
+        "txt_file": "GeodesicIcosahedron17.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 18 [4,4]",
+        "json_file": "GeodesicIcosahedron18.json",
+        "txt_file": "GeodesicIcosahedron18.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 19 [7,0]",
+        "json_file": "GeodesicIcosahedron19.json",
+        "txt_file": "GeodesicIcosahedron19.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 2 [2,0] (Pentakis Icosidodecahedron)",
+        "json_file": "GeodesicIcosahedron2.json",
+        "txt_file": "GeodesicIcosahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 20 [5,3]",
+        "json_file": "GeodesicIcosahedron20.json",
+        "txt_file": "GeodesicIcosahedron20.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 21 [6,2]",
+        "json_file": "GeodesicIcosahedron21.json",
+        "txt_file": "GeodesicIcosahedron21.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 22 [7,1]",
+        "json_file": "GeodesicIcosahedron22.json",
+        "txt_file": "GeodesicIcosahedron22.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 222 [15,15]",
+        "json_file": "GeodesicIcosahedron222.json",
+        "txt_file": "GeodesicIcosahedron222.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 223 [26,0]",
+        "json_file": "GeodesicIcosahedron223.json",
+        "txt_file": "GeodesicIcosahedron223.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 23 [5,4]",
+        "json_file": "GeodesicIcosahedron23.json",
+        "txt_file": "GeodesicIcosahedron23.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 24 [6,3]",
+        "json_file": "GeodesicIcosahedron24.json",
+        "txt_file": "GeodesicIcosahedron24.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 25 [8,0]",
+        "json_file": "GeodesicIcosahedron25.json",
+        "txt_file": "GeodesicIcosahedron25.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 26 [7,2]",
+        "json_file": "GeodesicIcosahedron26.json",
+        "txt_file": "GeodesicIcosahedron26.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 27 [8,1]",
+        "json_file": "GeodesicIcosahedron27.json",
+        "txt_file": "GeodesicIcosahedron27.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 28 [5,5]",
+        "json_file": "GeodesicIcosahedron28.json",
+        "txt_file": "GeodesicIcosahedron28.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 29 [6,4]",
+        "json_file": "GeodesicIcosahedron29.json",
+        "txt_file": "GeodesicIcosahedron29.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 30 [7,3]",
+        "json_file": "GeodesicIcosahedron30.json",
+        "txt_file": "GeodesicIcosahedron30.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 5 [2,2] (Hexakis-Pentakis Chamfered Dodecahedron)",
+        "json_file": "GeodesicIcosahedron5.json",
+        "txt_file": "GeodesicIcosahedron5.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 6 [3,1]",
+        "json_file": "GeodesicIcosahedron6.json",
+        "txt_file": "GeodesicIcosahedron6.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 7 [4,0]",
+        "json_file": "GeodesicIcosahedron7.json",
+        "txt_file": "GeodesicIcosahedron7.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 8 [3,2]",
+        "json_file": "GeodesicIcosahedron8.json",
+        "txt_file": "GeodesicIcosahedron8.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 9 [4,1]",
+        "json_file": "GeodesicIcosahedron9.json",
+        "txt_file": "GeodesicIcosahedron9.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Gyrate Deltoidal Icositetrahedron",
+        "json_file": "GyrateDeltoidalIcositetrahedron.json",
+        "txt_file": "GyrateDeltoidalIcositetrahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Hendecagonal Dodecahedron with 12 overarching faces",
+        "json_file": "OverarchingHendecagonalDodecahedron.json",
+        "txt_file": "OverarchingHendecagonalDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagonal Dodecahedron (type A) (C3-symmetric form 3)",
+        "json_file": "HeptagonalDodecahedronA_C3_3.json",
+        "txt_file": "HeptagonalDodecahedronA_C3_3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagonal Dodecahedron (type A) (S4-symmetric form 1)",
+        "json_file": "HeptagonalDodecahedronA_S4_1.json",
+        "txt_file": "HeptagonalDodecahedronA_S4_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagonal Dodecahedron (type B) (form 1)",
+        "json_file": "HeptagonalDodecahedronB1.json",
+        "txt_file": "HeptagonalDodecahedronB1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagonal Dodecahedron (type C) (form 1)",
+        "json_file": "HeptagonalDodecahedronC1.json",
+        "txt_file": "HeptagonalDodecahedronC1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagonal Dodecahedron (type D) (form 3)",
+        "json_file": "HeptagonalDodecahedronD3.json",
+        "txt_file": "HeptagonalDodecahedronD3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Hexpropello Cube (dextro) (canonical)",
+        "json_file": "RhexpropelloCube1.json",
+        "txt_file": "RhexpropelloCube1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Hexpropello Dodecahedron (dextro) (canonical)",
+        "json_file": "RhexpropelloDodecahedron1.json",
+        "txt_file": "RhexpropelloDodecahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Icosahedron",
+        "json_file": "Icosahedron.json",
+        "txt_file": "Icosahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/Icosahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/Icosahedron.txt",
+        "original_name": "Icosahedron",
+        "original_category": "Platonic"
+      },
+      {
+        "name": "Icosidodecadodecahedron",
+        "json_file": "Icosidodecadodecahedron.json",
+        "txt_file": "Icosidodecadodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Jessen's Orthogonal Icosahedron",
+        "json_file": "Jessen.json",
+        "txt_file": "Jessen.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Joined Cuboctahedron",
+        "json_file": "JoinedCuboctahedron.json",
+        "txt_file": "JoinedCuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Joined Icosidodecahedron",
+        "json_file": "JoinedIcosidodecahedron.json",
+        "txt_file": "JoinedIcosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Knotted Dodecahedron",
+        "json_file": "KnottedDodecahedron.json",
+        "txt_file": "KnottedDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "L-Propello R-Pentagonal Icositetrahedron (canonical)",
+        "json_file": "LpropelloRpentagonalIcositetrahedron.json",
+        "txt_file": "LpropelloRpentagonalIcositetrahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Medial Triambic Icosahedron",
+        "json_file": "MedialTriambicIcosahedron.json",
+        "txt_file": "MedialTriambicIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Octagonal Dodecahedron with 8 overarching faces",
+        "json_file": "OverarchingOctagonalDodecahedron.json",
+        "txt_file": "OverarchingOctagonalDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Orthokis Propello Cube (canonical)",
+        "json_file": "OrthokisPropelloCube.json",
+        "txt_file": "OrthokisPropelloCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Orthokis Propello Dodecahedron (canonical)",
+        "json_file": "OrthokisPropelloDodecahedron.json",
+        "txt_file": "OrthokisPropelloDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Propello Cube (canonical)",
+        "json_file": "PropelloCube.json",
+        "txt_file": "PropelloCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Propello Disdyakis Dodecahedron (canonical)",
+        "json_file": "PropelloDisdyakisDodecahedron.json",
+        "txt_file": "PropelloDisdyakisDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Propello Dodecahedron (canonical)",
+        "json_file": "PropelloDodecahedron.json",
+        "txt_file": "PropelloDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Propello Icosahedron (canonical)",
+        "json_file": "PropelloIcosahedron.json",
+        "txt_file": "PropelloIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Propello Octahedron (canonical)",
+        "json_file": "PropelloOctahedron.json",
+        "txt_file": "PropelloOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Propello Pentakis Dodecahedron (canonical)",
+        "json_file": "PropelloPentakisDodecahedron.json",
+        "txt_file": "PropelloPentakisDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Propello Tetrahedron (canonical)",
+        "json_file": "PropelloTetrahedron.json",
+        "txt_file": "PropelloTetrahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pyritohedrally Expanded Dodecahedron (canonical)",
+        "json_file": "PyritohedrallyExpandedDodecahedron.json",
+        "txt_file": "PyritohedrallyExpandedDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Dodecahedron #1 (canonical)",
+        "json_file": "SelfDualDodecahedron1.json",
+        "txt_file": "SelfDualDodecahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Dodecahedron #12 (canonical)",
+        "json_file": "SelfDualDodecahedron12.json",
+        "txt_file": "SelfDualDodecahedron12.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Dodecahedron #14 (canonical)",
+        "json_file": "SelfDualDodecahedron14.json",
+        "txt_file": "SelfDualDodecahedron14.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Dodecahedron #18 (canonical)",
+        "json_file": "SelfDualDodecahedron18.json",
+        "txt_file": "SelfDualDodecahedron18.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Dodecahedron #2 (canonical)",
+        "json_file": "SelfDualDodecahedron2.json",
+        "txt_file": "SelfDualDodecahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Dodecahedron #3 (canonical)",
+        "json_file": "SelfDualDodecahedron3.json",
+        "txt_file": "SelfDualDodecahedron3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Dodecahedron #38 (canonical)",
+        "json_file": "SelfDualDodecahedron38.json",
+        "txt_file": "SelfDualDodecahedron38.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Dodecahedron #4 (canonical)",
+        "json_file": "SelfDualDodecahedron4.json",
+        "txt_file": "SelfDualDodecahedron4.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Dodecahedron #5 (canonical)",
+        "json_file": "SelfDualDodecahedron5.json",
+        "txt_file": "SelfDualDodecahedron5.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Dodecahedron #51 (canonical)",
+        "json_file": "SelfDualDodecahedron51.json",
+        "txt_file": "SelfDualDodecahedron51.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Dodecahedron #7 (canonical)",
+        "json_file": "SelfDualDodecahedron7.json",
+        "txt_file": "SelfDualDodecahedron7.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Dodecahedron #8 (canonical)",
+        "json_file": "SelfDualDodecahedron8.json",
+        "txt_file": "SelfDualDodecahedron8.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Dodecahedron #83 (canonical)",
+        "json_file": "SelfDualDodecahedron83.json",
+        "txt_file": "SelfDualDodecahedron83.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Dodecahedron #90 (canonical)",
+        "json_file": "SelfDualDodecahedron90.json",
+        "txt_file": "SelfDualDodecahedron90.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Icosioctahedron #1 (canonical)",
+        "json_file": "SelfDualIcosioctahedron1.json",
+        "txt_file": "SelfDualIcosioctahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Icosioctahedron #2 (canonical)",
+        "json_file": "SelfDualIcosioctahedron2.json",
+        "txt_file": "SelfDualIcosioctahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Icosioctahedron #3 (canonical)",
+        "json_file": "SelfDualIcosioctahedron3.json",
+        "txt_file": "SelfDualIcosioctahedron3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Icosioctahedron #4 (canonical)",
+        "json_file": "SelfDualIcosioctahedron4.json",
+        "txt_file": "SelfDualIcosioctahedron4.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Octahedron #1 (canonical)",
+        "json_file": "SelfDualOctahedron1.json",
+        "txt_file": "SelfDualOctahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Octahedron #2 (canonical)",
+        "json_file": "SelfDualOctahedron2.json",
+        "txt_file": "SelfDualOctahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Octahedron #3 (canonical)",
+        "json_file": "SelfDualOctahedron3.json",
+        "txt_file": "SelfDualOctahedron3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Octahedron #5 (canonical)",
+        "json_file": "SelfDualOctahedron5.json",
+        "txt_file": "SelfDualOctahedron5.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Octahedron #6 (canonical)",
+        "json_file": "SelfDualOctahedron6.json",
+        "txt_file": "SelfDualOctahedron6.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetrahedron (canonical)",
+        "json_file": "SelfDualTetrahedron.json",
+        "txt_file": "SelfDualTetrahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with Ih Symmetry (1 of 2) (Icosahedron)",
+        "json_file": "SimplestIh_1.json",
+        "txt_file": "SimplestIh_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with Ih Symmetry (2 of 2) (Dodecahedron)",
+        "json_file": "SimplestIh_2.json",
+        "txt_file": "SimplestIh_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with Oh Symmetry (1 of 2) (Octahedron)",
+        "json_file": "SimplestOh_1.json",
+        "txt_file": "SimplestOh_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with Oh Symmetry (2 of 2) (Cube)",
+        "json_file": "SimplestOh_2.json",
+        "txt_file": "SimplestOh_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with T Symmetry (Propello Tetrahedron)",
+        "json_file": "SimplestT.json",
+        "txt_file": "SimplestT.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with Td Symmetry (Tetrahedron)",
+        "json_file": "SimplestTd.json",
+        "txt_file": "SimplestTd.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Square Dipyramid (Octahedron)",
+        "json_file": "SquareDipyramid.json",
+        "txt_file": "SquareDipyramid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Square Prism (Cube)",
+        "json_file": "SquarePrism.json",
+        "txt_file": "SquarePrism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Tetrahedrally Expanded Tetrated Dodecahedron (canonical)",
+        "json_file": "TetrahedrallyExpandedTetratedDodecahedron.json",
+        "txt_file": "TetrahedrallyExpandedTetratedDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Tetrahedron",
+        "json_file": "Tetrahedron.json",
+        "txt_file": "Tetrahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/Tetrahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/Tetrahedron.txt",
+        "original_name": "Tetrahedron",
+        "original_category": "Platonic"
+      },
+      {
+        "name": "Tetrakis Cuboctahedron (canonical)",
+        "json_file": "TetrakisCuboctahedron.json",
+        "txt_file": "TetrakisCuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Tetrated Dodecahedron (canonical)",
+        "json_file": "TetratedDodecahedron.json",
+        "txt_file": "TetratedDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Triangular Antiprism (Octahedron)",
+        "json_file": "TriangularAntiprism.json",
+        "txt_file": "TriangularAntiprism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Trigonal Trapezohedron (Cube)",
+        "json_file": "TrigonalTrapezohedron.json",
+        "txt_file": "TrigonalTrapezohedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      }
+    ],
+    "Archimedean Solids": [
+      {
+        "name": "10-Truncated Triakis Icosahedron (canonical)",
+        "json_file": "10TruncatedTriakisIcosahedron2.json",
+        "txt_file": "10TruncatedTriakisIcosahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "4-5-Truncated Deltoidal Hexecontahedron with truncation depth chosen",
+        "json_file": "45TruncatedDeltoidalHexecontahedron1.json",
+        "txt_file": "45TruncatedDeltoidalHexecontahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "4-Truncated Deltoidal Icositetrahedron (canonical)",
+        "json_file": "4TruncatedDeltoidalIcositetrahedron2.json",
+        "txt_file": "4TruncatedDeltoidalIcositetrahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "5-Truncated Deltoidal Hexecontahedron (canonical)",
+        "json_file": "5TruncatedDeltoidalHexecontahedron.json",
+        "txt_file": "5TruncatedDeltoidalHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "6-Truncated Joined Truncated Tetrahedron (canonical)",
+        "json_file": "6TruncatedJoinedTruncatedTetrahedron1.json",
+        "txt_file": "6TruncatedJoinedTruncatedTetrahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "6-Truncated Pentakis Dodecahedron (canonical)",
+        "json_file": "6TruncatedPentakisDodecahedron2.json",
+        "txt_file": "6TruncatedPentakisDodecahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "6-Truncated Tetrakis Hexahedron (canonical)",
+        "json_file": "6TruncatedTetrakisHexahedron2.json",
+        "txt_file": "6TruncatedTetrakisHexahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "6-Truncated Triakis Tetrahedron (canonical)",
+        "json_file": "6TruncatedTriakisTetrahedron2.json",
+        "txt_file": "6TruncatedTriakisTetrahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "8-Truncated Triakis Octahedron (canonical)",
+        "json_file": "8TruncatedTriakisOctahedron2.json",
+        "txt_file": "8TruncatedTriakisOctahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Dual Snub Truncated Icosahedron with radius = 1",
+        "json_file": "BiscribedDualSnubTruncatedIcosahedron.json",
+        "txt_file": "BiscribedDualSnubTruncatedIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Dual Snub Truncated Octahedron with radius = 1",
+        "json_file": "BiscribedDualSnubTruncatedOctahedron.json",
+        "txt_file": "BiscribedDualSnubTruncatedOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed L-Propello L-Snub Cube with inradius = 1",
+        "json_file": "BiscribedLpropelloLsnubCube.json",
+        "txt_file": "BiscribedLpropelloLsnubCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Orthotruncated Propello Icosahedron with inradius = 1",
+        "json_file": "BiscribedOrthotruncatedPropelloIcosahedron.json",
+        "txt_file": "BiscribedOrthotruncatedPropelloIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Orthotruncated Propello Octahedron with inradius = 1",
+        "json_file": "BiscribedOrthotruncatedPropelloOctahedron.json",
+        "txt_file": "BiscribedOrthotruncatedPropelloOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Pentakis Snub Dodecahedron (laevo) with radius = 1",
+        "json_file": "BiscribedPentakisLsnubDodecahedron.json",
+        "txt_file": "BiscribedPentakisLsnubDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Propello Truncated Icosahedron with inradius = 1",
+        "json_file": "BiscribedPropelloTruncatedIcosahedron.json",
+        "txt_file": "BiscribedPropelloTruncatedIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Propello Truncated Icosidodecahedron with inradius = 1",
+        "json_file": "BiscribedPropelloTruncatedIcosidodecahedron.json",
+        "txt_file": "BiscribedPropelloTruncatedIcosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Propello Truncated Octahedron with inradius = 1",
+        "json_file": "BiscribedPropelloTruncatedOctahedron.json",
+        "txt_file": "BiscribedPropelloTruncatedOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Snub Cube (laevo) with inradius = 1",
+        "json_file": "BiscribedLsnubCube.json",
+        "txt_file": "BiscribedLsnubCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Snub Dodecahedron (laevo) with inradius = 1",
+        "json_file": "BiscribedLsnubDodecahedron.json",
+        "txt_file": "BiscribedLsnubDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Snub Truncated Icosahedron with inradius = 1",
+        "json_file": "BiscribedSnubTruncatedIcosahedron.json",
+        "txt_file": "BiscribedSnubTruncatedIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Snub Truncated Octahedron with inradius = 1",
+        "json_file": "BiscribedSnubTruncatedOctahedron.json",
+        "txt_file": "BiscribedSnubTruncatedOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Tetrakis Snub Cube (laevo) with radius = 1",
+        "json_file": "BiscribedTetrakisLsnubCube.json",
+        "txt_file": "BiscribedTetrakisLsnubCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Truncated Cuboctahedron with inradius = 1",
+        "json_file": "BiscribedTruncatedCuboctahedron.json",
+        "txt_file": "BiscribedTruncatedCuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Truncated Icosahedron with inradius = 1",
+        "json_file": "BiscribedTruncatedIcosahedron.json",
+        "txt_file": "BiscribedTruncatedIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Truncated Icosidodecahedron with inradius = 1",
+        "json_file": "BiscribedTruncatedIcosidodecahedron.json",
+        "txt_file": "BiscribedTruncatedIcosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Truncated Octahedron with inradius = 1",
+        "json_file": "BiscribedTruncatedOctahedron.json",
+        "txt_file": "BiscribedTruncatedOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Canonical Truncated Rhombicosidodecahedron",
+        "json_file": "CanonicalTruncatedRhombicosidodecahedron.json",
+        "txt_file": "CanonicalTruncatedRhombicosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Canonical Truncated Rhombicuboctahedron",
+        "json_file": "CanonicalTruncatedRhombicuboctahedron.json",
+        "txt_file": "CanonicalTruncatedRhombicuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Canonical Truncated Snub Cube (laevo)",
+        "json_file": "CanonicalTruncatedLsnubCube.json",
+        "txt_file": "CanonicalTruncatedLsnubCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Canonical Truncated Snub Dodecahedron (laevo)",
+        "json_file": "CanonicalTruncatedLsnubDodecahedron.json",
+        "txt_file": "CanonicalTruncatedLsnubDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Canonical Truncated Truncated Cube",
+        "json_file": "CanonicalTruncatedTruncatedCube.json",
+        "txt_file": "CanonicalTruncatedTruncatedCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Canonical Truncated Truncated Cuboctahedron",
+        "json_file": "CanonicalTruncatedTruncatedCuboctahedron.json",
+        "txt_file": "CanonicalTruncatedTruncatedCuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Canonical Truncated Truncated Dodecahedron",
+        "json_file": "CanonicalTruncatedTruncatedDodecahedron.json",
+        "txt_file": "CanonicalTruncatedTruncatedDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Canonical Truncated Truncated Icosahedron",
+        "json_file": "CanonicalTruncatedTruncatedIcosahedron.json",
+        "txt_file": "CanonicalTruncatedTruncatedIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Canonical Truncated Truncated Icosidodecahedron",
+        "json_file": "CanonicalTruncatedTruncatedIcosidodecahedron.json",
+        "txt_file": "CanonicalTruncatedTruncatedIcosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Canonical Truncated Truncated Octahedron",
+        "json_file": "CanonicalTruncatedTruncatedOctahedron.json",
+        "txt_file": "CanonicalTruncatedTruncatedOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Canonical Truncated Truncated Tetrahedron",
+        "json_file": "CanonicalTruncatedTruncatedTetrahedron.json",
+        "txt_file": "CanonicalTruncatedTruncatedTetrahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Chamfered Truncated Icosahedron (canonical)",
+        "json_file": "ChamferedTruncatedIcosahedron.json",
+        "txt_file": "ChamferedTruncatedIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Cubitruncated Cuboctahedron",
+        "json_file": "CubitruncatedCuboctahedron.json",
+        "txt_file": "CubitruncatedCuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 1 [1,1] (Truncated Icosahedron)",
+        "json_file": "DualGeodesicIcosahedron1.json",
+        "txt_file": "DualGeodesicIcosahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 4 [3,0] (Truncated Pentakis Dodecahedron)",
+        "json_file": "DualGeodesicIcosahedron4.json",
+        "txt_file": "DualGeodesicIcosahedron4.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Geodesic Icosahedron Pattern 5 [2,2] (Truncated Pentakis Icosidodecahedron)",
+        "json_file": "DualGeodesicIcosahedron5.json",
+        "txt_file": "DualGeodesicIcosahedron5.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Snub Hexpropello Dodecahedron (canonical)",
+        "json_file": "DualSnubHexpropelloDodecahedron.json",
+        "txt_file": "DualSnubHexpropelloDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Snub Truncated Icosahedron (canonical)",
+        "json_file": "DualSnubTruncatedIcosahedron.json",
+        "txt_file": "DualSnubTruncatedIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Dual Snub Truncated Octahedron (canonical)",
+        "json_file": "DualSnubTruncatedOctahedron.json",
+        "txt_file": "DualSnubTruncatedOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Elongated Square Gyrobicupola",
+        "json_file": "ElongatedSquareGyrobicupola.json",
+        "txt_file": "ElongatedSquareGyrobicupola.txt",
+        "page_url": "https://dmccooey.com/polyhedra/ElongatedSquareGyrobicupola.html",
+        "txt_url": "https://dmccooey.com/polyhedra/ElongatedSquareGyrobicupola.txt",
+        "original_name": "Elongated Square Gyrobicupola",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Expanded Joined Truncated Pentakis Dodecahedron (canonical)",
+        "json_file": "ExpandedJoinedTruncatedPentakisDodecahedron.json",
+        "txt_file": "ExpandedJoinedTruncatedPentakisDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Expanded Propello Truncated Icosahedron (canonical)",
+        "json_file": "ExpandedPropelloTruncatedIcosahedron.json",
+        "txt_file": "ExpandedPropelloTruncatedIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Cube Pattern 1 [1,1] (Rhombic Dodecahedron)",
+        "json_file": "GeodesicCube1.json",
+        "txt_file": "GeodesicCube1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Icosahedron Pattern 4 [3,0] (Hexakis-Pentakis Truncated Icosahedron)",
+        "json_file": "GeodesicIcosahedron4.json",
+        "txt_file": "GeodesicIcosahedron4.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 1 [1,1] (Deltoidal Hexecontahedron)",
+        "json_file": "GeodesicRT1.json",
+        "txt_file": "GeodesicRT1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 10 [3,3]",
+        "json_file": "GeodesicRT10.json",
+        "txt_file": "GeodesicRT10.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 11 [4,2]",
+        "json_file": "GeodesicRT11.json",
+        "txt_file": "GeodesicRT11.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 12 [5,0]",
+        "json_file": "GeodesicRT12.json",
+        "txt_file": "GeodesicRT12.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 124 [12,12]",
+        "json_file": "GeodesicRT124.json",
+        "txt_file": "GeodesicRT124.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 125 [17,0]",
+        "json_file": "GeodesicRT125.json",
+        "txt_file": "GeodesicRT125.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 13 [4,3]",
+        "json_file": "GeodesicRT13.json",
+        "txt_file": "GeodesicRT13.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 14 [5,1]",
+        "json_file": "GeodesicRT14.json",
+        "txt_file": "GeodesicRT14.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 15 [5,2]",
+        "json_file": "GeodesicRT15.json",
+        "txt_file": "GeodesicRT15.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 16 [4,4]",
+        "json_file": "GeodesicRT16.json",
+        "txt_file": "GeodesicRT16.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 17 [5,3]",
+        "json_file": "GeodesicRT17.json",
+        "txt_file": "GeodesicRT17.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 18 [6,0]",
+        "json_file": "GeodesicRT18.json",
+        "txt_file": "GeodesicRT18.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 19 [6,1]",
+        "json_file": "GeodesicRT19.json",
+        "txt_file": "GeodesicRT19.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 2 [2,0]",
+        "json_file": "GeodesicRT2.json",
+        "txt_file": "GeodesicRT2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 20 [6,2]",
+        "json_file": "GeodesicRT20.json",
+        "txt_file": "GeodesicRT20.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 21 [5,4]",
+        "json_file": "GeodesicRT21.json",
+        "txt_file": "GeodesicRT21.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 22 [6,3]",
+        "json_file": "GeodesicRT22.json",
+        "txt_file": "GeodesicRT22.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 23 [7,0]",
+        "json_file": "GeodesicRT23.json",
+        "txt_file": "GeodesicRT23.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 24 [7,1]",
+        "json_file": "GeodesicRT24.json",
+        "txt_file": "GeodesicRT24.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 25 [5,5]",
+        "json_file": "GeodesicRT25.json",
+        "txt_file": "GeodesicRT25.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 26 [6,4]",
+        "json_file": "GeodesicRT26.json",
+        "txt_file": "GeodesicRT26.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 27 [7,2]",
+        "json_file": "GeodesicRT27.json",
+        "txt_file": "GeodesicRT27.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 28 [7,3]",
+        "json_file": "GeodesicRT28.json",
+        "txt_file": "GeodesicRT28.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 29 [6,5]",
+        "json_file": "GeodesicRT29.json",
+        "txt_file": "GeodesicRT29.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 3 [2,1]",
+        "json_file": "GeodesicRT3.json",
+        "txt_file": "GeodesicRT3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 30 [8,0]",
+        "json_file": "GeodesicRT30.json",
+        "txt_file": "GeodesicRT30.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 4 [2,2]",
+        "json_file": "GeodesicRT4.json",
+        "txt_file": "GeodesicRT4.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 5 [3,0]",
+        "json_file": "GeodesicRT5.json",
+        "txt_file": "GeodesicRT5.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 7 [3,2]",
+        "json_file": "GeodesicRT7.json",
+        "txt_file": "GeodesicRT7.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 8 [4,0]",
+        "json_file": "GeodesicRT8.json",
+        "txt_file": "GeodesicRT8.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Geodesic Rhombic Triacontahedron Pattern 9 [4,1]",
+        "json_file": "GeodesicRT9.json",
+        "txt_file": "GeodesicRT9.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Cubicuboctahedron",
+        "json_file": "GreatCubicuboctahedron.json",
+        "txt_file": "GreatCubicuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Dirhombicosidodecahedron",
+        "json_file": "GreatDirhombicosidodecahedron.json",
+        "txt_file": "GreatDirhombicosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Ditrigonal Dodecicosidodecahedron",
+        "json_file": "GreatDitrigonalDodecicosidodecahedron.json",
+        "txt_file": "GreatDitrigonalDodecicosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Dodecicosidodecahedron",
+        "json_file": "GreatDodecicosidodecahedron.json",
+        "txt_file": "GreatDodecicosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Icosicosidodecahedron",
+        "json_file": "GreatIcosicosidodecahedron.json",
+        "txt_file": "GreatIcosicosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Icosidodecahedron",
+        "json_file": "GreatIcosidodecahedron.json",
+        "txt_file": "GreatIcosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Inverted Snub Icosidodecahedron",
+        "json_file": "GreatInvertedSnubIcosidodecahedron.json",
+        "txt_file": "GreatInvertedSnubIcosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Retrosnub Icosidodecahedron",
+        "json_file": "GreatRetrosnubIcosidodecahedron.json",
+        "txt_file": "GreatRetrosnubIcosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Rhombic Triacontahedron",
+        "json_file": "GreatRhombicTriacontahedron.json",
+        "txt_file": "GreatRhombicTriacontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Rhombidodecacron",
+        "json_file": "GreatRhombidodecacron.json",
+        "txt_file": "GreatRhombidodecacron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Rhombidodecahedron",
+        "json_file": "GreatRhombidodecahedron.json",
+        "txt_file": "GreatRhombidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Rhombihexahedron",
+        "json_file": "GreatRhombihexahedron.json",
+        "txt_file": "GreatRhombihexahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Snub Dodecicosidodecahedron",
+        "json_file": "GreatSnubDodecicosidodecahedron.json",
+        "txt_file": "GreatSnubDodecicosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Truncated Cuboctahedron",
+        "json_file": "GreatTruncatedCuboctahedron.json",
+        "txt_file": "GreatTruncatedCuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Truncated Icosidodecahedron",
+        "json_file": "GreatTruncatedIcosidodecahedron.json",
+        "txt_file": "GreatTruncatedIcosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Icositruncated Dodecadodecahedron",
+        "json_file": "IcositruncatedDodecadodecahedron.json",
+        "txt_file": "IcositruncatedDodecadodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Joined Rhombicosidodecahedron",
+        "json_file": "JoinedRhombicosidodecahedron.json",
+        "txt_file": "JoinedRhombicosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Joined Rhombicuboctahedron",
+        "json_file": "JoinedRhombicuboctahedron.json",
+        "txt_file": "JoinedRhombicuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Joined Snub Cube (dextro)",
+        "json_file": "JoinedRsnubCube.json",
+        "txt_file": "JoinedRsnubCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Joined Snub Cube (laevo)",
+        "json_file": "JoinedLsnubCube.json",
+        "txt_file": "JoinedLsnubCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Joined Snub Dodecahedron (dextro)",
+        "json_file": "JoinedRsnubDodecahedron.json",
+        "txt_file": "JoinedRsnubDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Joined Snub Dodecahedron (laevo)",
+        "json_file": "JoinedLsnubDodecahedron.json",
+        "txt_file": "JoinedLsnubDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Joined Truncated Cube",
+        "json_file": "JoinedTruncatedCube.json",
+        "txt_file": "JoinedTruncatedCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Joined Truncated Dodecahedron",
+        "json_file": "JoinedTruncatedDodecahedron.json",
+        "txt_file": "JoinedTruncatedDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Joined Truncated Icosahedron",
+        "json_file": "JoinedTruncatedIcosahedron.json",
+        "txt_file": "JoinedTruncatedIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Joined Truncated Icosidodecahedron",
+        "json_file": "JoinedTruncatedIcosidodecahedron.json",
+        "txt_file": "JoinedTruncatedIcosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Joined Truncated Octahedron",
+        "json_file": "JoinedTruncatedOctahedron.json",
+        "txt_file": "JoinedTruncatedOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Joined Truncated Tetrahedron",
+        "json_file": "JoinedTruncatedTetrahedron.json",
+        "txt_file": "JoinedTruncatedTetrahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "L-Propello L-Snub Cube (canonical)",
+        "json_file": "LpropelloLsnubCube.json",
+        "txt_file": "LpropelloLsnubCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Orthotruncated Propello Icosahedron (canonical)",
+        "json_file": "OrthotruncatedPropelloIcosahedron.json",
+        "txt_file": "OrthotruncatedPropelloIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Orthotruncated Propello Octahedron (canonical)",
+        "json_file": "OrthotruncatedPropelloOctahedron.json",
+        "txt_file": "OrthotruncatedPropelloOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentakis Snub Dodecahedron (laevo) (canonical)",
+        "json_file": "PentakisLsnubDodecahedron.json",
+        "txt_file": "PentakisLsnubDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Propello Truncated Cuboctahedron (canonical)",
+        "json_file": "PropelloTruncatedCuboctahedron.json",
+        "txt_file": "PropelloTruncatedCuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Propello Truncated Icosahedron (canonical)",
+        "json_file": "PropelloTruncatedIcosahedron.json",
+        "txt_file": "PropelloTruncatedIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Propello Truncated Icosidodecahedron (canonical)",
+        "json_file": "PropelloTruncatedIcosidodecahedron.json",
+        "txt_file": "PropelloTruncatedIcosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Propello Truncated Octahedron (canonical)",
+        "json_file": "PropelloTruncatedOctahedron.json",
+        "txt_file": "PropelloTruncatedOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rectified Rhombicosidodecahedron",
+        "json_file": "RectifiedRhombicosidodecahedron.json",
+        "txt_file": "RectifiedRhombicosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rectified Rhombicuboctahedron",
+        "json_file": "RectifiedRhombicuboctahedron.json",
+        "txt_file": "RectifiedRhombicuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rectified Snub Cube (laevo)",
+        "json_file": "RectifiedLsnubCube.json",
+        "txt_file": "RectifiedLsnubCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rectified Snub Dodecahedron (laevo)",
+        "json_file": "RectifiedLsnubDodecahedron.json",
+        "txt_file": "RectifiedLsnubDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rectified Truncated Cube",
+        "json_file": "RectifiedTruncatedCube.json",
+        "txt_file": "RectifiedTruncatedCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rectified Truncated Cuboctahedron",
+        "json_file": "RectifiedTruncatedCuboctahedron.json",
+        "txt_file": "RectifiedTruncatedCuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rectified Truncated Dodecahedron",
+        "json_file": "RectifiedTruncatedDodecahedron.json",
+        "txt_file": "RectifiedTruncatedDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rectified Truncated Icosahedron",
+        "json_file": "RectifiedTruncatedIcosahedron.json",
+        "txt_file": "RectifiedTruncatedIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rectified Truncated Icosidodecahedron",
+        "json_file": "RectifiedTruncatedIcosidodecahedron.json",
+        "txt_file": "RectifiedTruncatedIcosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rectified Truncated Octahedron",
+        "json_file": "RectifiedTruncatedOctahedron.json",
+        "txt_file": "RectifiedTruncatedOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rectified Truncated Tetrahedron",
+        "json_file": "RectifiedTruncatedTetrahedron.json",
+        "txt_file": "RectifiedTruncatedTetrahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rhombic Enneacontahedron",
+        "json_file": "RhombicEnneacontahedron.json",
+        "txt_file": "RhombicEnneacontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rhombic Hexecontahedron",
+        "json_file": "RhombicHexecontahedron.json",
+        "txt_file": "RhombicHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rhombic Icosahedron",
+        "json_file": "RhombicIcosahedron.json",
+        "txt_file": "RhombicIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rhombicosacron",
+        "json_file": "Rhombicosacron.json",
+        "txt_file": "Rhombicosacron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rhombicosahedron",
+        "json_file": "Rhombicosahedron.json",
+        "txt_file": "Rhombicosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rhombicuboctahedron",
+        "json_file": "Rhombicuboctahedron.json",
+        "txt_file": "Rhombicuboctahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/Rhombicuboctahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/Rhombicuboctahedron.txt",
+        "original_name": "Rhombicuboctahedron",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Rhombidodecadodecahedron",
+        "json_file": "Rhombidodecadodecahedron.json",
+        "txt_file": "Rhombidodecadodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with I Symmetry (1 of 4) (Snub Dodecahedron)",
+        "json_file": "SimplestI_1.json",
+        "txt_file": "SimplestI_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with O Symmetry (1 of 4) (Snub Cube)",
+        "json_file": "SimplestO_1.json",
+        "txt_file": "SimplestO_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Cubicuboctahedron",
+        "json_file": "SmallCubicuboctahedron.json",
+        "txt_file": "SmallCubicuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Ditrigonal Icosidodecahedron",
+        "json_file": "SmallDitrigonalIcosidodecahedron.json",
+        "txt_file": "SmallDitrigonalIcosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Dodecicosidodecahedron",
+        "json_file": "SmallDodecicosidodecahedron.json",
+        "txt_file": "SmallDodecicosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Icosicosidodecahedron",
+        "json_file": "SmallIcosicosidodecahedron.json",
+        "txt_file": "SmallIcosicosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Retrosnub Icosicosidodecahedron",
+        "json_file": "SmallRetrosnubIcosicosidodecahedron.json",
+        "txt_file": "SmallRetrosnubIcosicosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Rhombidodecacron",
+        "json_file": "SmallRhombidodecacron.json",
+        "txt_file": "SmallRhombidodecacron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Rhombidodecahedron",
+        "json_file": "SmallRhombidodecahedron.json",
+        "txt_file": "SmallRhombidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Rhombihexacron",
+        "json_file": "SmallRhombihexacron.json",
+        "txt_file": "SmallRhombihexacron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Rhombihexahedron",
+        "json_file": "SmallRhombihexahedron.json",
+        "txt_file": "SmallRhombihexahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Snub Icosicosidodecahedron",
+        "json_file": "SmallSnubIcosicosidodecahedron.json",
+        "txt_file": "SmallSnubIcosicosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Snub Cube (dextro)",
+        "json_file": "RsnubCube.json",
+        "txt_file": "RsnubCube.txt",
+        "page_url": "https://dmccooey.com/polyhedra/RsnubCube.html",
+        "txt_url": "https://dmccooey.com/polyhedra/RsnubCube.txt",
+        "original_name": "Snub Cube (dextro)",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Snub Cube (laevo)",
+        "json_file": "LsnubCube.json",
+        "txt_file": "LsnubCube.txt",
+        "page_url": "https://dmccooey.com/polyhedra/LsnubCube.html",
+        "txt_url": "https://dmccooey.com/polyhedra/LsnubCube.txt",
+        "original_name": "Snub Cube (laevo)",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Snub Cuboctahedron (canonical)",
+        "json_file": "SnubCuboctahedron.json",
+        "txt_file": "SnubCuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Snub Dodecadodecahedron",
+        "json_file": "SnubDodecadodecahedron.json",
+        "txt_file": "SnubDodecadodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Snub Dodecahedron (dextro)",
+        "json_file": "RsnubDodecahedron.json",
+        "txt_file": "RsnubDodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/RsnubDodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/RsnubDodecahedron.txt",
+        "original_name": "Snub Dodecahedron (dextro)",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Snub Hexpropello Dodecahedron (canonical)",
+        "json_file": "SnubHexpropelloDodecahedron.json",
+        "txt_file": "SnubHexpropelloDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Snub Icosidodecadodecahedron",
+        "json_file": "SnubIcosidodecadodecahedron.json",
+        "txt_file": "SnubIcosidodecadodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Snub Icosidodecahedron (canonical)",
+        "json_file": "SnubIcosidodecahedron.json",
+        "txt_file": "SnubIcosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Snub Truncated Icosahedron (canonical)",
+        "json_file": "SnubTruncatedIcosahedron.json",
+        "txt_file": "SnubTruncatedIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Snub Truncated Octahedron (canonical)",
+        "json_file": "SnubTruncatedOctahedron.json",
+        "txt_file": "SnubTruncatedOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Stellated Truncated Hexahedron",
+        "json_file": "StellatedTruncatedHexahedron.json",
+        "txt_file": "StellatedTruncatedHexahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Tetrakis Snub Cube (laevo) (canonical)",
+        "json_file": "TetrakisLsnubCube.json",
+        "txt_file": "TetrakisLsnubCube.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Truncated Cuboctahedron",
+        "json_file": "TruncatedCuboctahedron.json",
+        "txt_file": "TruncatedCuboctahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/TruncatedCuboctahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/TruncatedCuboctahedron.txt",
+        "original_name": "Truncated Cuboctahedron",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Truncated Disdyakis Dodecahedron with truncation depths chosen to make",
+        "json_file": "TruncatedDisdyakisDodecahedron2.json",
+        "txt_file": "TruncatedDisdyakisDodecahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Truncated Disdyakis Triacontahedron with truncation depths chosen to",
+        "json_file": "TruncatedDisdyakisTriacontahedron2.json",
+        "txt_file": "TruncatedDisdyakisTriacontahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Truncated Dodecadodecahedron",
+        "json_file": "TruncatedDodecadodecahedron.json",
+        "txt_file": "TruncatedDodecadodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Truncated Dodecahedron",
+        "json_file": "TruncatedDodecahedron.json",
+        "txt_file": "TruncatedDodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/TruncatedDodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/TruncatedDodecahedron.txt",
+        "original_name": "Truncated Dodecahedron",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Truncated Icosidodecahedron",
+        "json_file": "TruncatedIcosidodecahedron.json",
+        "txt_file": "TruncatedIcosidodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/TruncatedIcosidodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/TruncatedIcosidodecahedron.txt",
+        "original_name": "Truncated Icosidodecahedron",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Truncated Pentakis Dodecahedron (canonical)",
+        "json_file": "TruncatedPentakisDodecahedron1.json",
+        "txt_file": "TruncatedPentakisDodecahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Truncated Tetrakis Hexahedron (canonical)",
+        "json_file": "TruncatedTetrakisHexahedron1.json",
+        "txt_file": "TruncatedTetrakisHexahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Uniform Great Rhombicosidodecahedron",
+        "json_file": "UniformGreatRhombicosidodecahedron.json",
+        "txt_file": "UniformGreatRhombicosidodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Uniform Great Rhombicuboctahedron",
+        "json_file": "UniformGreatRhombicuboctahedron.json",
+        "txt_file": "UniformGreatRhombicuboctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      }
+    ],
+    "Catalan Solids": [
+      {
+        "name": "Biscribed Disdyakis Triacontahedron with radius = 1",
+        "json_file": "BiscribedDisdyakisTriacontahedron.json",
+        "txt_file": "BiscribedDisdyakisTriacontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Propello Disdyakis Triacontahedron with radius = 1",
+        "json_file": "BiscribedPropelloDisdyakisTriacontahedron.json",
+        "txt_file": "BiscribedPropelloDisdyakisTriacontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Propello Tetrakis Hexahedron with radius = 1",
+        "json_file": "BiscribedPropelloTetrakisHexahedron.json",
+        "txt_file": "BiscribedPropelloTetrakisHexahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Deltoidal Hexecontahedron",
+        "json_file": "DeltoidalHexecontahedron.json",
+        "txt_file": "DeltoidalHexecontahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/DeltoidalHexecontahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/DeltoidalHexecontahedron.txt",
+        "original_name": "Deltoidal Hexecontahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Deltoidal Icositetrahedron",
+        "json_file": "DeltoidalIcositetrahedron.json",
+        "txt_file": "DeltoidalIcositetrahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/DeltoidalIcositetrahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/DeltoidalIcositetrahedron.txt",
+        "original_name": "Deltoidal Icositetrahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Disdyakis Dodecahedron",
+        "json_file": "DisdyakisDodecahedron.json",
+        "txt_file": "DisdyakisDodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/DisdyakisDodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/DisdyakisDodecahedron.txt",
+        "original_name": "Disdyakis Dodecahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Great Deltoidal Hexecontahedron",
+        "json_file": "GreatDeltoidalHexecontahedron.json",
+        "txt_file": "GreatDeltoidalHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Deltoidal Icositetrahedron",
+        "json_file": "GreatDeltoidalIcositetrahedron.json",
+        "txt_file": "GreatDeltoidalIcositetrahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Disdyakis Dodecahedron",
+        "json_file": "GreatDisdyakisDodecahedron.json",
+        "txt_file": "GreatDisdyakisDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Disdyakis Triacontahedron",
+        "json_file": "GreatDisdyakisTriacontahedron.json",
+        "txt_file": "GreatDisdyakisTriacontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Pentakis Dodecahedron",
+        "json_file": "GreatPentakisDodecahedron.json",
+        "txt_file": "GreatPentakisDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Stellapentakis Dodecahedron",
+        "json_file": "GreatStellapentakisDodecahedron.json",
+        "txt_file": "GreatStellapentakisDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Triakis Icosahedron",
+        "json_file": "GreatTriakisIcosahedron.json",
+        "txt_file": "GreatTriakisIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Triakis Octahedron",
+        "json_file": "GreatTriakisOctahedron.json",
+        "txt_file": "GreatTriakisOctahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Medial Deltoidal Hexecontahedron",
+        "json_file": "MedialDeltoidalHexecontahedron.json",
+        "txt_file": "MedialDeltoidalHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Medial Disdyakis Triacontahedron",
+        "json_file": "MedialDisdyakisTriacontahedron.json",
+        "txt_file": "MedialDisdyakisTriacontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagonal Hexecontahedron (dextro)",
+        "json_file": "RpentagonalHexecontahedron.json",
+        "txt_file": "RpentagonalHexecontahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/RpentagonalHexecontahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/RpentagonalHexecontahedron.txt",
+        "original_name": "Pentagonal Hexecontahedron (dextro)",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Pentagonal Hexecontahedron (laevo)",
+        "json_file": "LpentagonalHexecontahedron.json",
+        "txt_file": "LpentagonalHexecontahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/LpentagonalHexecontahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/LpentagonalHexecontahedron.txt",
+        "original_name": "Pentagonal Hexecontahedron (laevo)",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Pentagonal Icositetrahedron (dextro)",
+        "json_file": "RpentagonalIcositetrahedron.json",
+        "txt_file": "RpentagonalIcositetrahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/RpentagonalIcositetrahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/RpentagonalIcositetrahedron.txt",
+        "original_name": "Pentagonal Icositetrahedron (dextro)",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Pentagonal Icositetrahedron (laevo)",
+        "json_file": "LpentagonalIcositetrahedron.json",
+        "txt_file": "LpentagonalIcositetrahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/LpentagonalIcositetrahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/LpentagonalIcositetrahedron.txt",
+        "original_name": "Pentagonal Icositetrahedron (laevo)",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Pentakis Dodecahedron",
+        "json_file": "PentakisDodecahedron.json",
+        "txt_file": "PentakisDodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/PentakisDodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/PentakisDodecahedron.txt",
+        "original_name": "Pentakis Dodecahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Propello Disdyakis Triacontahedron (canonical)",
+        "json_file": "PropelloDisdyakisTriacontahedron.json",
+        "txt_file": "PropelloDisdyakisTriacontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Propello Tetrakis Hexahedron (canonical)",
+        "json_file": "PropelloTetrakisHexahedron.json",
+        "txt_file": "PropelloTetrakisHexahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Rhombic Dodecahedron",
+        "json_file": "RhombicDodecahedron.json",
+        "txt_file": "RhombicDodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/RhombicDodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/RhombicDodecahedron.txt",
+        "original_name": "Rhombic Dodecahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Rhombic Triacontahedron",
+        "json_file": "RhombicTriacontahedron.json",
+        "txt_file": "RhombicTriacontahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/RhombicTriacontahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/RhombicTriacontahedron.txt",
+        "original_name": "Rhombic Triacontahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Small Stellapentakis Dodecahedron",
+        "json_file": "SmallStellapentakisDodecahedron.json",
+        "txt_file": "SmallStellapentakisDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Tetrakis Hexahedron",
+        "json_file": "TetrakisHexahedron.json",
+        "txt_file": "TetrakisHexahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/TetrakisHexahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/TetrakisHexahedron.txt",
+        "original_name": "Tetrakis Hexahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Triakis Icosahedron",
+        "json_file": "TriakisIcosahedron.json",
+        "txt_file": "TriakisIcosahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/TriakisIcosahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/TriakisIcosahedron.txt",
+        "original_name": "Triakis Icosahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Triakis Octahedron",
+        "json_file": "TriakisOctahedron.json",
+        "txt_file": "TriakisOctahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/TriakisOctahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/TriakisOctahedron.txt",
+        "original_name": "Triakis Octahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Triakis Tetrahedron",
+        "json_file": "TriakisTetrahedron.json",
+        "txt_file": "TriakisTetrahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/TriakisTetrahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/TriakisTetrahedron.txt",
+        "original_name": "Triakis Tetrahedron",
+        "original_category": "Catalan"
+      }
+    ],
+    "Kepler-Poinsot Solids": [
+      {
+        "name": "Great Dodecahedron",
+        "json_file": "GreatDodecahedron.json",
+        "txt_file": "GreatDodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/GreatDodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/GreatDodecahedron.txt",
+        "original_name": "Great Dodecahedron",
+        "original_category": "KeplerPoinsot"
+      },
+      {
+        "name": "Great Icosahedron",
+        "json_file": "GreatIcosahedron.json",
+        "txt_file": "GreatIcosahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/GreatIcosahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/GreatIcosahedron.txt",
+        "original_name": "Great Icosahedron",
+        "original_category": "KeplerPoinsot"
+      },
+      {
+        "name": "Great Stellated Truncated Dodecahedron",
+        "json_file": "GreatStellatedTruncatedDodecahedron.json",
+        "txt_file": "GreatStellatedTruncatedDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Stellated Dodecahedron",
+        "json_file": "SmallStellatedDodecahedron.json",
+        "txt_file": "SmallStellatedDodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/SmallStellatedDodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/SmallStellatedDodecahedron.txt",
+        "original_name": "Small Stellated Dodecahedron",
+        "original_category": "KeplerPoinsot"
+      },
+      {
+        "name": "Small Stellated Truncated Dodecahedron",
+        "json_file": "SmallStellatedTruncatedDodecahedron.json",
+        "txt_file": "SmallStellatedTruncatedDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Truncated Great Dodecahedron",
+        "json_file": "TruncatedGreatDodecahedron.json",
+        "txt_file": "TruncatedGreatDodecahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Truncated Great Icosahedron",
+        "json_file": "TruncatedGreatIcosahedron.json",
+        "txt_file": "TruncatedGreatIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      }
+    ],
+    "Uniform Polyhedra": [
+      {
+        "name": "Cubohemioctahedron",
+        "json_file": "Cubohemioctahedron.json",
+        "txt_file": "Cubohemioctahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/Cubohemioctahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/Cubohemioctahedron.txt",
+        "original_name": "Cubohemioctahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Great Dodecahemicosahedron",
+        "json_file": "GreatDodecahemicosahedron.json",
+        "txt_file": "GreatDodecahemicosahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/GreatDodecahemicosahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/GreatDodecahemicosahedron.txt",
+        "original_name": "Great Dodecahemicosahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Great Dodecahemidodecahedron",
+        "json_file": "GreatDodecahemidodecahedron.json",
+        "txt_file": "GreatDodecahemidodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/GreatDodecahemidodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/GreatDodecahemidodecahedron.txt",
+        "original_name": "Great Dodecahemidodecahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Great Icosihemidodecahedron",
+        "json_file": "GreatIcosihemidodecahedron.json",
+        "txt_file": "GreatIcosihemidodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/GreatIcosihemidodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/GreatIcosihemidodecahedron.txt",
+        "original_name": "Great Icosihemidodecahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Octahemioctahedron",
+        "json_file": "Octahemioctahedron.json",
+        "txt_file": "Octahemioctahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/Octahemioctahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/Octahemioctahedron.txt",
+        "original_name": "Octahemioctahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Small Dodecahemicosahedron",
+        "json_file": "SmallDodecahemicosahedron.json",
+        "txt_file": "SmallDodecahemicosahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/SmallDodecahemicosahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/SmallDodecahemicosahedron.txt",
+        "original_name": "Small Dodecahemicosahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Small Dodecahemidodecahedron",
+        "json_file": "SmallDodecahemidodecahedron.json",
+        "txt_file": "SmallDodecahemidodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/SmallDodecahemidodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/SmallDodecahemidodecahedron.txt",
+        "original_name": "Small Dodecahemidodecahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Small Icosihemidodecahedron",
+        "json_file": "SmallIcosihemidodecahedron.json",
+        "txt_file": "SmallIcosihemidodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/SmallIcosihemidodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/SmallIcosihemidodecahedron.txt",
+        "original_name": "Small Icosihemidodecahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Tetrahemihexahedron",
+        "json_file": "Tetrahemihexahedron.json",
+        "txt_file": "Tetrahemihexahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/Tetrahemihexahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/Tetrahemihexahedron.txt",
+        "original_name": "Tetrahemihexahedron",
+        "original_category": "VersiRegular"
+      }
+    ],
+    "Prisms and Antiprisms": [
+      {
+        "name": "Heptagonal Antiprism",
+        "json_file": "HeptagonalAntiprism.json",
+        "txt_file": "HeptagonalAntiprism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagonal Prism",
+        "json_file": "HeptagonalPrism.json",
+        "txt_file": "HeptagonalPrism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagrammic 7/2 Antiprism",
+        "json_file": "Heptagrammic72Antiprism.json",
+        "txt_file": "Heptagrammic72Antiprism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagrammic 7/3 Antiprism",
+        "json_file": "Heptagrammic73Antiprism.json",
+        "txt_file": "Heptagrammic73Antiprism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagrammic 7/3 Prism",
+        "json_file": "Heptagrammic73Prism.json",
+        "txt_file": "Heptagrammic73Prism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagrammic Crossed Antiprism",
+        "json_file": "HeptagrammicCrossedAntiprism.json",
+        "txt_file": "HeptagrammicCrossedAntiprism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Hexagonal Antiprism",
+        "json_file": "HexagonalAntiprism.json",
+        "txt_file": "HexagonalAntiprism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Hexagonal Antiprism-Trapezohedron Toroid",
+        "json_file": "HexagonalAntiprismTrapezohedronToroid.json",
+        "txt_file": "HexagonalAntiprismTrapezohedronToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Hexagonal Prism",
+        "json_file": "HexagonalPrism.json",
+        "txt_file": "HexagonalPrism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Hexagonal Trapezohedron-Antiprism Toroid",
+        "json_file": "HexagonalTrapezohedronAntiprismToroid.json",
+        "txt_file": "HexagonalTrapezohedronAntiprismToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Octagonal Antiprism",
+        "json_file": "OctagonalAntiprism.json",
+        "txt_file": "OctagonalAntiprism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Octagonal Prism",
+        "json_file": "OctagonalPrism.json",
+        "txt_file": "OctagonalPrism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Octagrammic Antiprism",
+        "json_file": "OctagrammicAntiprism.json",
+        "txt_file": "OctagrammicAntiprism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Octagrammic Crossed Antiprism",
+        "json_file": "OctagrammicCrossedAntiprism.json",
+        "txt_file": "OctagrammicCrossedAntiprism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Octagrammic Prism",
+        "json_file": "OctagrammicPrism.json",
+        "txt_file": "OctagrammicPrism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagonal Antiprism",
+        "json_file": "PentagonalAntiprism.json",
+        "txt_file": "PentagonalAntiprism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagonal Antiprism-Trapezohedron Toroid",
+        "json_file": "PentagonalAntiprismTrapezohedronToroid.json",
+        "txt_file": "PentagonalAntiprismTrapezohedronToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagonal Prism",
+        "json_file": "PentagonalPrism.json",
+        "txt_file": "PentagonalPrism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagonal Trapezohedron-Antiprism Toroid",
+        "json_file": "PentagonalTrapezohedronAntiprismToroid.json",
+        "txt_file": "PentagonalTrapezohedronAntiprismToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagrammic Antiprism",
+        "json_file": "PentagrammicAntiprism.json",
+        "txt_file": "PentagrammicAntiprism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagrammic Crossed Antiprism",
+        "json_file": "PentagrammicCrossedAntiprism.json",
+        "txt_file": "PentagrammicCrossedAntiprism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagrammic Prism",
+        "json_file": "PentagrammicPrism.json",
+        "txt_file": "PentagrammicPrism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Tetragonal Toroid with 18 faces (type B) (antiprismatic form)",
+        "json_file": "RegularTetragonalToroid18B1.json",
+        "txt_file": "RegularTetragonalToroid18B1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D10h Symmetry (2 of 2) (Decagonal Prism)",
+        "json_file": "SimplestD10h_2.json",
+        "txt_file": "SimplestD10h_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D3h Symmetry (2 of 2) (Triangular Prism)",
+        "json_file": "SimplestD3h_2.json",
+        "txt_file": "SimplestD3h_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D4v Symmetry (1 of 2) (Square Antiprism)",
+        "json_file": "SimplestD4v_1.json",
+        "txt_file": "SimplestD4v_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D5h Symmetry (2 of 2) (Pentagonal Prism)",
+        "json_file": "SimplestD5h_2.json",
+        "txt_file": "SimplestD5h_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D5v Symmetry (1 of 2) (Pentagonal Antiprism)",
+        "json_file": "SimplestD5v_1.json",
+        "txt_file": "SimplestD5v_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D6h Symmetry (2 of 2) (Hexagonal Prism)",
+        "json_file": "SimplestD6h_2.json",
+        "txt_file": "SimplestD6h_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D6v Symmetry (1 of 2) (Hexagonal Antiprism)",
+        "json_file": "SimplestD6v_1.json",
+        "txt_file": "SimplestD6v_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D7h Symmetry (2 of 2) (Heptagonal Prism)",
+        "json_file": "SimplestD7h_2.json",
+        "txt_file": "SimplestD7h_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D8h Symmetry (2 of 2) (Octagonal Prism)",
+        "json_file": "SimplestD8h_2.json",
+        "txt_file": "SimplestD8h_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D9h Symmetry (2 of 2) (Enneagonal Prism)",
+        "json_file": "SimplestD9h_2.json",
+        "txt_file": "SimplestD9h_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Square Antiprism",
+        "json_file": "SquareAntiprism.json",
+        "txt_file": "SquareAntiprism.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Square Antiprism-Trapezohedron Toroid",
+        "json_file": "SquareAntiprismTrapezohedronToroid.json",
+        "txt_file": "SquareAntiprismTrapezohedronToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Tetragonal Trapezohedron-Antiprism Toroid",
+        "json_file": "TetragonalTrapezohedronAntiprismToroid.json",
+        "txt_file": "TetragonalTrapezohedronAntiprismToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      }
+    ],
+    "Cupolae and Rotundae": [
+      {
+        "name": "Bilunabirotunda",
+        "json_file": "Bilunabirotunda.json",
+        "txt_file": "Bilunabirotunda.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Triangular Hebesphenorotunda",
+        "json_file": "TriangularHebesphenorotunda.json",
+        "txt_file": "TriangularHebesphenorotunda.txt",
+        "page_url": "",
+        "txt_url": ""
+      }
+    ],
+    "Duals": [
+      {
+        "name": "Improper Self-Dual Decahedron #1 (canonical)",
+        "json_file": "ImproperSelfDualDecahedron1.json",
+        "txt_file": "ImproperSelfDualDecahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Klein Map Dual {3,7}_8 (Schulte & Wills)",
+        "json_file": "KleinDual.json",
+        "txt_file": "KleinDual.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual 76-hedron (canonical)",
+        "json_file": "SelfDual76hedron.json",
+        "txt_file": "SelfDual76hedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Decahedron #1 (canonical)",
+        "json_file": "SelfDualDecahedron1.json",
+        "txt_file": "SelfDualDecahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Decahedron #11 (canonical)",
+        "json_file": "SelfDualDecahedron11.json",
+        "txt_file": "SelfDualDecahedron11.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Decahedron #12 (canonical)",
+        "json_file": "SelfDualDecahedron12.json",
+        "txt_file": "SelfDualDecahedron12.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Decahedron #13 (canonical)",
+        "json_file": "SelfDualDecahedron13.json",
+        "txt_file": "SelfDualDecahedron13.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Decahedron #19 (canonical)",
+        "json_file": "SelfDualDecahedron19.json",
+        "txt_file": "SelfDualDecahedron19.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Decahedron #2 (canonical)",
+        "json_file": "SelfDualDecahedron2.json",
+        "txt_file": "SelfDualDecahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Decahedron #22 (canonical)",
+        "json_file": "SelfDualDecahedron22.json",
+        "txt_file": "SelfDualDecahedron22.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Decahedron #28 (canonical)",
+        "json_file": "SelfDualDecahedron28.json",
+        "txt_file": "SelfDualDecahedron28.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Decahedron #3 (canonical)",
+        "json_file": "SelfDualDecahedron3.json",
+        "txt_file": "SelfDualDecahedron3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Decahedron #4 (canonical)",
+        "json_file": "SelfDualDecahedron4.json",
+        "txt_file": "SelfDualDecahedron4.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Decahedron #5 (canonical)",
+        "json_file": "SelfDualDecahedron5.json",
+        "txt_file": "SelfDualDecahedron5.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Decahedron #6 (canonical)",
+        "json_file": "SelfDualDecahedron6.json",
+        "txt_file": "SelfDualDecahedron6.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Decahedron #8 (canonical)",
+        "json_file": "SelfDualDecahedron8.json",
+        "txt_file": "SelfDualDecahedron8.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Enneahedron #1 (canonical)",
+        "json_file": "SelfDualEnneahedron1.json",
+        "txt_file": "SelfDualEnneahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Enneahedron #10 (canonical)",
+        "json_file": "SelfDualEnneahedron10.json",
+        "txt_file": "SelfDualEnneahedron10.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Enneahedron #11 (canonical)",
+        "json_file": "SelfDualEnneahedron11.json",
+        "txt_file": "SelfDualEnneahedron11.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Enneahedron #2 (canonical)",
+        "json_file": "SelfDualEnneahedron2.json",
+        "txt_file": "SelfDualEnneahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Enneahedron #3 (canonical)",
+        "json_file": "SelfDualEnneahedron3.json",
+        "txt_file": "SelfDualEnneahedron3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Enneahedron #4 (canonical)",
+        "json_file": "SelfDualEnneahedron4.json",
+        "txt_file": "SelfDualEnneahedron4.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Enneahedron #5 (canonical)",
+        "json_file": "SelfDualEnneahedron5.json",
+        "txt_file": "SelfDualEnneahedron5.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Enneahedron #8 (canonical)",
+        "json_file": "SelfDualEnneahedron8.json",
+        "txt_file": "SelfDualEnneahedron8.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hendecahedron #1 (canonical)",
+        "json_file": "SelfDualHendecahedron1.json",
+        "txt_file": "SelfDualHendecahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hendecahedron #12 (canonical)",
+        "json_file": "SelfDualHendecahedron12.json",
+        "txt_file": "SelfDualHendecahedron12.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hendecahedron #2 (canonical)",
+        "json_file": "SelfDualHendecahedron2.json",
+        "txt_file": "SelfDualHendecahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hendecahedron #22 (canonical)",
+        "json_file": "SelfDualHendecahedron22.json",
+        "txt_file": "SelfDualHendecahedron22.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hendecahedron #25 (canonical)",
+        "json_file": "SelfDualHendecahedron25.json",
+        "txt_file": "SelfDualHendecahedron25.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hendecahedron #29 (canonical)",
+        "json_file": "SelfDualHendecahedron29.json",
+        "txt_file": "SelfDualHendecahedron29.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hendecahedron #3 (canonical)",
+        "json_file": "SelfDualHendecahedron3.json",
+        "txt_file": "SelfDualHendecahedron3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hendecahedron #32 (canonical)",
+        "json_file": "SelfDualHendecahedron32.json",
+        "txt_file": "SelfDualHendecahedron32.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hendecahedron #4 (canonical)",
+        "json_file": "SelfDualHendecahedron4.json",
+        "txt_file": "SelfDualHendecahedron4.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hendecahedron #40 (canonical)",
+        "json_file": "SelfDualHendecahedron40.json",
+        "txt_file": "SelfDualHendecahedron40.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hendecahedron #7 (canonical)",
+        "json_file": "SelfDualHendecahedron7.json",
+        "txt_file": "SelfDualHendecahedron7.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hendecahedron #8 (canonical)",
+        "json_file": "SelfDualHendecahedron8.json",
+        "txt_file": "SelfDualHendecahedron8.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hendecahedron #9 (canonical)",
+        "json_file": "SelfDualHendecahedron9.json",
+        "txt_file": "SelfDualHendecahedron9.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Heptahedron #1 (canonical)",
+        "json_file": "SelfDualHeptahedron1.json",
+        "txt_file": "SelfDualHeptahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Heptahedron #2 (canonical)",
+        "json_file": "SelfDualHeptahedron2.json",
+        "txt_file": "SelfDualHeptahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Heptahedron #3 (canonical)",
+        "json_file": "SelfDualHeptahedron3.json",
+        "txt_file": "SelfDualHeptahedron3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Heptahedron #4 (canonical)",
+        "json_file": "SelfDualHeptahedron4.json",
+        "txt_file": "SelfDualHeptahedron4.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #1 (canonical)",
+        "json_file": "SelfDualHexadecahedron1.json",
+        "txt_file": "SelfDualHexadecahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #10 (canonical)",
+        "json_file": "SelfDualHexadecahedron10.json",
+        "txt_file": "SelfDualHexadecahedron10.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #100 (canonical)",
+        "json_file": "SelfDualHexadecahedron100.json",
+        "txt_file": "SelfDualHexadecahedron100.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #11 (canonical)",
+        "json_file": "SelfDualHexadecahedron11.json",
+        "txt_file": "SelfDualHexadecahedron11.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #1143 (canonical)",
+        "json_file": "SelfDualHexadecahedron1143.json",
+        "txt_file": "SelfDualHexadecahedron1143.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #12 (canonical)",
+        "json_file": "SelfDualHexadecahedron12.json",
+        "txt_file": "SelfDualHexadecahedron12.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #120 (canonical)",
+        "json_file": "SelfDualHexadecahedron120.json",
+        "txt_file": "SelfDualHexadecahedron120.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #1256 (canonical)",
+        "json_file": "SelfDualHexadecahedron1256.json",
+        "txt_file": "SelfDualHexadecahedron1256.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #126 (canonical)",
+        "json_file": "SelfDualHexadecahedron126.json",
+        "txt_file": "SelfDualHexadecahedron126.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #144 (canonical)",
+        "json_file": "SelfDualHexadecahedron144.json",
+        "txt_file": "SelfDualHexadecahedron144.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #1462 (canonical)",
+        "json_file": "SelfDualHexadecahedron1462.json",
+        "txt_file": "SelfDualHexadecahedron1462.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #147 (canonical)",
+        "json_file": "SelfDualHexadecahedron147.json",
+        "txt_file": "SelfDualHexadecahedron147.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #152 (canonical)",
+        "json_file": "SelfDualHexadecahedron152.json",
+        "txt_file": "SelfDualHexadecahedron152.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #159 (canonical)",
+        "json_file": "SelfDualHexadecahedron159.json",
+        "txt_file": "SelfDualHexadecahedron159.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #17 (canonical)",
+        "json_file": "SelfDualHexadecahedron17.json",
+        "txt_file": "SelfDualHexadecahedron17.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #2 (canonical)",
+        "json_file": "SelfDualHexadecahedron2.json",
+        "txt_file": "SelfDualHexadecahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #20 (canonical)",
+        "json_file": "SelfDualHexadecahedron20.json",
+        "txt_file": "SelfDualHexadecahedron20.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #24 (canonical)",
+        "json_file": "SelfDualHexadecahedron24.json",
+        "txt_file": "SelfDualHexadecahedron24.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #3 (canonical)",
+        "json_file": "SelfDualHexadecahedron3.json",
+        "txt_file": "SelfDualHexadecahedron3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #508 (canonical)",
+        "json_file": "SelfDualHexadecahedron508.json",
+        "txt_file": "SelfDualHexadecahedron508.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #51 (canonical)",
+        "json_file": "SelfDualHexadecahedron51.json",
+        "txt_file": "SelfDualHexadecahedron51.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #6 (canonical)",
+        "json_file": "SelfDualHexadecahedron6.json",
+        "txt_file": "SelfDualHexadecahedron6.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #63 (canonical)",
+        "json_file": "SelfDualHexadecahedron63.json",
+        "txt_file": "SelfDualHexadecahedron63.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #68 (canonical)",
+        "json_file": "SelfDualHexadecahedron68.json",
+        "txt_file": "SelfDualHexadecahedron68.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #69 (canonical)",
+        "json_file": "SelfDualHexadecahedron69.json",
+        "txt_file": "SelfDualHexadecahedron69.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #731 (canonical)",
+        "json_file": "SelfDualHexadecahedron731.json",
+        "txt_file": "SelfDualHexadecahedron731.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #8 (canonical)",
+        "json_file": "SelfDualHexadecahedron8.json",
+        "txt_file": "SelfDualHexadecahedron8.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #9 (canonical)",
+        "json_file": "SelfDualHexadecahedron9.json",
+        "txt_file": "SelfDualHexadecahedron9.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #92 (canonical)",
+        "json_file": "SelfDualHexadecahedron92.json",
+        "txt_file": "SelfDualHexadecahedron92.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #97 (canonical)",
+        "json_file": "SelfDualHexadecahedron97.json",
+        "txt_file": "SelfDualHexadecahedron97.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexadecahedron #98 (canonical)",
+        "json_file": "SelfDualHexadecahedron98.json",
+        "txt_file": "SelfDualHexadecahedron98.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexahedron #1 (canonical)",
+        "json_file": "SelfDualHexahedron1.json",
+        "txt_file": "SelfDualHexahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Hexahedron #2 (canonical)",
+        "json_file": "SelfDualHexahedron2.json",
+        "txt_file": "SelfDualHexahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #1 (canonical)",
+        "json_file": "SelfDualPentadecahedron1.json",
+        "txt_file": "SelfDualPentadecahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #18 (canonical)",
+        "json_file": "SelfDualPentadecahedron18.json",
+        "txt_file": "SelfDualPentadecahedron18.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #2 (canonical)",
+        "json_file": "SelfDualPentadecahedron2.json",
+        "txt_file": "SelfDualPentadecahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #22 (canonical)",
+        "json_file": "SelfDualPentadecahedron22.json",
+        "txt_file": "SelfDualPentadecahedron22.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #230 (canonical)",
+        "json_file": "SelfDualPentadecahedron230.json",
+        "txt_file": "SelfDualPentadecahedron230.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #297 (canonical)",
+        "json_file": "SelfDualPentadecahedron297.json",
+        "txt_file": "SelfDualPentadecahedron297.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #3 (canonical)",
+        "json_file": "SelfDualPentadecahedron3.json",
+        "txt_file": "SelfDualPentadecahedron3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #30 (canonical)",
+        "json_file": "SelfDualPentadecahedron30.json",
+        "txt_file": "SelfDualPentadecahedron30.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #36 (canonical)",
+        "json_file": "SelfDualPentadecahedron36.json",
+        "txt_file": "SelfDualPentadecahedron36.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #364 (canonical)",
+        "json_file": "SelfDualPentadecahedron364.json",
+        "txt_file": "SelfDualPentadecahedron364.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #4 (canonical)",
+        "json_file": "SelfDualPentadecahedron4.json",
+        "txt_file": "SelfDualPentadecahedron4.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #414 (canonical)",
+        "json_file": "SelfDualPentadecahedron414.json",
+        "txt_file": "SelfDualPentadecahedron414.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #47 (canonical)",
+        "json_file": "SelfDualPentadecahedron47.json",
+        "txt_file": "SelfDualPentadecahedron47.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #5 (canonical)",
+        "json_file": "SelfDualPentadecahedron5.json",
+        "txt_file": "SelfDualPentadecahedron5.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #57 (canonical)",
+        "json_file": "SelfDualPentadecahedron57.json",
+        "txt_file": "SelfDualPentadecahedron57.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #605 (canonical)",
+        "json_file": "SelfDualPentadecahedron605.json",
+        "txt_file": "SelfDualPentadecahedron605.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #637 (canonical)",
+        "json_file": "SelfDualPentadecahedron637.json",
+        "txt_file": "SelfDualPentadecahedron637.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #7 (canonical)",
+        "json_file": "SelfDualPentadecahedron7.json",
+        "txt_file": "SelfDualPentadecahedron7.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentadecahedron #80 (canonical)",
+        "json_file": "SelfDualPentadecahedron80.json",
+        "txt_file": "SelfDualPentadecahedron80.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Pentahedron (canonical)",
+        "json_file": "SelfDualPentahedron.json",
+        "txt_file": "SelfDualPentahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetracontahedron #1 (canonical)",
+        "json_file": "SelfDualTetracontahedron1.json",
+        "txt_file": "SelfDualTetracontahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetracontahedron #2 (canonical)",
+        "json_file": "SelfDualTetracontahedron2.json",
+        "txt_file": "SelfDualTetracontahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetracontahedron #3 (canonical)",
+        "json_file": "SelfDualTetracontahedron3.json",
+        "txt_file": "SelfDualTetracontahedron3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetracontahedron #4 (canonical)",
+        "json_file": "SelfDualTetracontahedron4.json",
+        "txt_file": "SelfDualTetracontahedron4.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetracontahedron #5 (canonical)",
+        "json_file": "SelfDualTetracontahedron5.json",
+        "txt_file": "SelfDualTetracontahedron5.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetracontahedron #6 (canonical)",
+        "json_file": "SelfDualTetracontahedron6.json",
+        "txt_file": "SelfDualTetracontahedron6.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #1 (canonical)",
+        "json_file": "SelfDualTetradecahedron1.json",
+        "txt_file": "SelfDualTetradecahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #121 (canonical)",
+        "json_file": "SelfDualTetradecahedron121.json",
+        "txt_file": "SelfDualTetradecahedron121.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #13 (canonical)",
+        "json_file": "SelfDualTetradecahedron13.json",
+        "txt_file": "SelfDualTetradecahedron13.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #15 (canonical)",
+        "json_file": "SelfDualTetradecahedron15.json",
+        "txt_file": "SelfDualTetradecahedron15.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #178 (canonical)",
+        "json_file": "SelfDualTetradecahedron178.json",
+        "txt_file": "SelfDualTetradecahedron178.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #185 (canonical)",
+        "json_file": "SelfDualTetradecahedron185.json",
+        "txt_file": "SelfDualTetradecahedron185.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #2 (canonical)",
+        "json_file": "SelfDualTetradecahedron2.json",
+        "txt_file": "SelfDualTetradecahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #22 (canonical)",
+        "json_file": "SelfDualTetradecahedron22.json",
+        "txt_file": "SelfDualTetradecahedron22.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #23 (canonical)",
+        "json_file": "SelfDualTetradecahedron23.json",
+        "txt_file": "SelfDualTetradecahedron23.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #24 (canonical)",
+        "json_file": "SelfDualTetradecahedron24.json",
+        "txt_file": "SelfDualTetradecahedron24.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #294 (canonical)",
+        "json_file": "SelfDualTetradecahedron294.json",
+        "txt_file": "SelfDualTetradecahedron294.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #325 (canonical)",
+        "json_file": "SelfDualTetradecahedron325.json",
+        "txt_file": "SelfDualTetradecahedron325.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #34 (canonical)",
+        "json_file": "SelfDualTetradecahedron34.json",
+        "txt_file": "SelfDualTetradecahedron34.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #356 (canonical)",
+        "json_file": "SelfDualTetradecahedron356.json",
+        "txt_file": "SelfDualTetradecahedron356.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #4 (canonical)",
+        "json_file": "SelfDualTetradecahedron4.json",
+        "txt_file": "SelfDualTetradecahedron4.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #5 (canonical)",
+        "json_file": "SelfDualTetradecahedron5.json",
+        "txt_file": "SelfDualTetradecahedron5.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #7 (canonical)",
+        "json_file": "SelfDualTetradecahedron7.json",
+        "txt_file": "SelfDualTetradecahedron7.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tetradecahedron #8 (canonical)",
+        "json_file": "SelfDualTetradecahedron8.json",
+        "txt_file": "SelfDualTetradecahedron8.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #1 (canonical)",
+        "json_file": "SelfDualTridecahedron1.json",
+        "txt_file": "SelfDualTridecahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #10 (canonical)",
+        "json_file": "SelfDualTridecahedron10.json",
+        "txt_file": "SelfDualTridecahedron10.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #102 (canonical)",
+        "json_file": "SelfDualTridecahedron102.json",
+        "txt_file": "SelfDualTridecahedron102.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #119 (canonical)",
+        "json_file": "SelfDualTridecahedron119.json",
+        "txt_file": "SelfDualTridecahedron119.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #131 (canonical)",
+        "json_file": "SelfDualTridecahedron131.json",
+        "txt_file": "SelfDualTridecahedron131.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #16 (canonical)",
+        "json_file": "SelfDualTridecahedron16.json",
+        "txt_file": "SelfDualTridecahedron16.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #17 (canonical)",
+        "json_file": "SelfDualTridecahedron17.json",
+        "txt_file": "SelfDualTridecahedron17.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #173 (canonical)",
+        "json_file": "SelfDualTridecahedron173.json",
+        "txt_file": "SelfDualTridecahedron173.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #18 (canonical)",
+        "json_file": "SelfDualTridecahedron18.json",
+        "txt_file": "SelfDualTridecahedron18.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #2 (canonical)",
+        "json_file": "SelfDualTridecahedron2.json",
+        "txt_file": "SelfDualTridecahedron2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #22 (canonical)",
+        "json_file": "SelfDualTridecahedron22.json",
+        "txt_file": "SelfDualTridecahedron22.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #3 (canonical)",
+        "json_file": "SelfDualTridecahedron3.json",
+        "txt_file": "SelfDualTridecahedron3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #34 (canonical)",
+        "json_file": "SelfDualTridecahedron34.json",
+        "txt_file": "SelfDualTridecahedron34.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #37 (canonical)",
+        "json_file": "SelfDualTridecahedron37.json",
+        "txt_file": "SelfDualTridecahedron37.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #39 (canonical)",
+        "json_file": "SelfDualTridecahedron39.json",
+        "txt_file": "SelfDualTridecahedron39.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #4 (canonical)",
+        "json_file": "SelfDualTridecahedron4.json",
+        "txt_file": "SelfDualTridecahedron4.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #48 (canonical)",
+        "json_file": "SelfDualTridecahedron48.json",
+        "txt_file": "SelfDualTridecahedron48.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #68 (canonical)",
+        "json_file": "SelfDualTridecahedron68.json",
+        "txt_file": "SelfDualTridecahedron68.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #7 (canonical)",
+        "json_file": "SelfDualTridecahedron7.json",
+        "txt_file": "SelfDualTridecahedron7.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #9 (canonical)",
+        "json_file": "SelfDualTridecahedron9.json",
+        "txt_file": "SelfDualTridecahedron9.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Self-Dual Tridecahedron #90 (canonical)",
+        "json_file": "SelfDualTridecahedron90.json",
+        "txt_file": "SelfDualTridecahedron90.txt",
+        "page_url": "",
+        "txt_url": ""
+      }
+    ],
+    "Miscellaneous": [
+      {
+        "name": "132-Pentagon Polyhedron",
+        "json_file": "132Pentagons.json",
+        "txt_file": "132Pentagons.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Anti-Heptagonal Iris Toroid",
+        "json_file": "AntiHeptagonalIrisToroid.json",
+        "txt_file": "AntiHeptagonalIrisToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Anti-Hexagonal Iris Toroid",
+        "json_file": "AntiHexagonalIrisToroid.json",
+        "txt_file": "AntiHexagonalIrisToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Anti-Octagonal Iris Toroid #1",
+        "json_file": "AntiOctagonalIrisToroid1.json",
+        "txt_file": "AntiOctagonalIrisToroid1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Anti-Octagonal Iris Toroid #2",
+        "json_file": "AntiOctagonalIrisToroid2.json",
+        "txt_file": "AntiOctagonalIrisToroid2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Associahedron (canonical)",
+        "json_file": "Associahedron.json",
+        "txt_file": "Associahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Biscribed Pentagonal Hexecontahedron (dextro) with radius = 1",
+        "json_file": "BiscribedRpentagonalHexecontahedron.json",
+        "txt_file": "BiscribedRpentagonalHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Borromean Rings",
+        "json_file": "BorromeanRings.json",
+        "txt_file": "BorromeanRings.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Cairo-Tiling Toroid with 16 faces (type A) (8 faces overarching)",
+        "json_file": "Cairo16A.json",
+        "txt_file": "Cairo16A.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Cairo-Tiling Toroid with 16 faces (type B) (square form)",
+        "json_file": "Cairo16B1.json",
+        "txt_file": "Cairo16B1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Cairo-Tiling Toroid with 16 faces (type C) (boomerang form)",
+        "json_file": "Cairo16C6.json",
+        "txt_file": "Cairo16C6.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Cairo-Tiling Toroid with 8 overarching faces (version 1)",
+        "json_file": "Cairo8_1.json",
+        "txt_file": "Cairo8_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Durer's Solid with 3*pi/7 apex angle and 4/7 truncation",
+        "json_file": "Durer.json",
+        "txt_file": "Durer.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Escher's Solid",
+        "json_file": "Escher.json",
+        "txt_file": "Escher.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Ditrigonal Dodecacronic Hexecontahedron",
+        "json_file": "GreatDitrigonalDodecacronicHexecontahedron.json",
+        "txt_file": "GreatDitrigonalDodecacronicHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Dodecacronic Hexecontahedron",
+        "json_file": "GreatDodecacronicHexecontahedron.json",
+        "txt_file": "GreatDodecacronicHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Dodecicosacron",
+        "json_file": "GreatDodecicosacron.json",
+        "txt_file": "GreatDodecicosacron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Dodecicosahedron",
+        "json_file": "GreatDodecicosahedron.json",
+        "txt_file": "GreatDodecicosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Hexacronic Icositetrahedron",
+        "json_file": "GreatHexacronicIcositetrahedron.json",
+        "txt_file": "GreatHexacronicIcositetrahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Hexagonal Hexecontahedron",
+        "json_file": "GreatHexagonalHexecontahedron.json",
+        "txt_file": "GreatHexagonalHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Icosacronic Hexecontahedron",
+        "json_file": "GreatIcosacronicHexecontahedron.json",
+        "txt_file": "GreatIcosacronicHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Inverted Pentagonal Hexecontahedron",
+        "json_file": "GreatInvertedPentagonalHexecontahedron.json",
+        "txt_file": "GreatInvertedPentagonalHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Pentagonal Hexecontahedron",
+        "json_file": "GreatPentagonalHexecontahedron.json",
+        "txt_file": "GreatPentagonalHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Pentagrammic Hexecontahedron",
+        "json_file": "GreatPentagrammicHexecontahedron.json",
+        "txt_file": "GreatPentagrammicHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Great Triambic Icosahedron",
+        "json_file": "GreatTriambicIcosahedron.json",
+        "txt_file": "GreatTriambicIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagonal Dipyramid",
+        "json_file": "HeptagonalDipyramid.json",
+        "txt_file": "HeptagonalDipyramid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagonal Iris Toroid",
+        "json_file": "HeptagonalIrisToroid.json",
+        "txt_file": "HeptagonalIrisToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagonal Trapezohedron",
+        "json_file": "HeptagonalTrapezohedron.json",
+        "txt_file": "HeptagonalTrapezohedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagrammic 7/2 Dipyramid",
+        "json_file": "Heptagrammic72Dipyramid.json",
+        "txt_file": "Heptagrammic72Dipyramid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Heptagrammic 7/2 Trapezohedron",
+        "json_file": "Heptagrammic72Trapezohedron.json",
+        "txt_file": "Heptagrammic72Trapezohedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Hexagonal Dipyramid",
+        "json_file": "HexagonalDipyramid.json",
+        "txt_file": "HexagonalDipyramid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Hexagonal Toroid with 8 overarching faces",
+        "json_file": "OverarchingHexagonalToroid8.json",
+        "txt_file": "OverarchingHexagonalToroid8.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Hexagonal Trapezohedron",
+        "json_file": "HexagonalTrapezohedron.json",
+        "txt_file": "HexagonalTrapezohedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Hexagonal Trapezohedron Toroid",
+        "json_file": "HexagonalTrapezohedronToroid.json",
+        "txt_file": "HexagonalTrapezohedronToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Hugel's Polyhedron",
+        "json_file": "Hugel.json",
+        "txt_file": "Hugel.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Isohedral Toroid with 24 faces",
+        "json_file": "IsohedralToroid24.json",
+        "txt_file": "IsohedralToroid24.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Isohedral Toroid with 32 faces",
+        "json_file": "IsohedralToroid32.json",
+        "txt_file": "IsohedralToroid32.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Klein Map {7,3}_8 with basic shape",
+        "json_file": "KleinBasic.json",
+        "txt_file": "KleinBasic.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Locally Regular Map {7,3} of Genus 11 (type A) (version 6)",
+        "json_file": "LocallyRegular_7_3_11_A6.json",
+        "txt_file": "LocallyRegular_7_3_11_A6.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Locally Regular Map {7,3} of Genus 5 (type A) (version 3)",
+        "json_file": "LocallyRegular_7_3_5_A3.json",
+        "txt_file": "LocallyRegular_7_3_5_A3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Medial Hexagonal Hexecontahedron",
+        "json_file": "MedialHexagonalHexecontahedron.json",
+        "txt_file": "MedialHexagonalHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Medial Icosacronic Hexecontahedron",
+        "json_file": "MedialIcosacronicHexecontahedron.json",
+        "txt_file": "MedialIcosacronicHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Medial Inverted Pentagonal Hexecontahedron",
+        "json_file": "MedialInvertedPentagonalHexecontahedron.json",
+        "txt_file": "MedialInvertedPentagonalHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Medial Pentagonal Hexecontahedron",
+        "json_file": "MedialPentagonalHexecontahedron.json",
+        "txt_file": "MedialPentagonalHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Octagonal Dipyramid",
+        "json_file": "OctagonalDipyramid.json",
+        "txt_file": "OctagonalDipyramid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Octagonal Iris Toroid",
+        "json_file": "OctagonalIrisToroid.json",
+        "txt_file": "OctagonalIrisToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Octagonal Trapezohedron",
+        "json_file": "OctagonalTrapezohedron.json",
+        "txt_file": "OctagonalTrapezohedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Octagrammic Concave Trapezohedron",
+        "json_file": "OctagrammicConcaveTrapezohedron.json",
+        "txt_file": "OctagrammicConcaveTrapezohedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Octagrammic Dipyramid",
+        "json_file": "OctagrammicDipyramid.json",
+        "txt_file": "OctagrammicDipyramid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Octagrammic Trapezohedron",
+        "json_file": "OctagrammicTrapezohedron.json",
+        "txt_file": "OctagrammicTrapezohedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagonal Bifrustum",
+        "json_file": "PentagonalBifrustum.json",
+        "txt_file": "PentagonalBifrustum.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagonal Dipyramid",
+        "json_file": "PentagonalDipyramid.json",
+        "txt_file": "PentagonalDipyramid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagonal Trapezohedron",
+        "json_file": "PentagonalTrapezohedron.json",
+        "txt_file": "PentagonalTrapezohedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagonal Trapezohedron Toroid",
+        "json_file": "PentagonalTrapezohedronToroid.json",
+        "txt_file": "PentagonalTrapezohedronToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagrammic Concave Trapezohedron",
+        "json_file": "PentagrammicConcaveTrapezohedron.json",
+        "txt_file": "PentagrammicConcaveTrapezohedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagrammic Dipyramid",
+        "json_file": "PentagrammicDipyramid.json",
+        "txt_file": "PentagrammicDipyramid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Pentagrammic Trapezohedron",
+        "json_file": "PentagrammicTrapezohedron.json",
+        "txt_file": "PentagrammicTrapezohedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 11 faces",
+        "json_file": "RegularHexagonalToroid11.json",
+        "txt_file": "RegularHexagonalToroid11.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 12 faces (type B)",
+        "json_file": "RegularHexagonalToroid12B.json",
+        "txt_file": "RegularHexagonalToroid12B.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 12 faces (type C) (knot form)",
+        "json_file": "RegularHexagonalToroid12C_Knot.json",
+        "txt_file": "RegularHexagonalToroid12C_Knot.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 12 faces (type C) (simple form)",
+        "json_file": "RegularHexagonalToroid12C1.json",
+        "txt_file": "RegularHexagonalToroid12C1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 12 faces (type D) (version 2)",
+        "json_file": "RegularHexagonalToroid12D2.json",
+        "txt_file": "RegularHexagonalToroid12D2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 13 faces (type A)",
+        "json_file": "RegularHexagonalToroid13A.json",
+        "txt_file": "RegularHexagonalToroid13A.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 13 faces (type B) (version 2)",
+        "json_file": "RegularHexagonalToroid13B2.json",
+        "txt_file": "RegularHexagonalToroid13B2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 14 faces (type A) (knot form)",
+        "json_file": "RegularHexagonalToroid14A_Knot.json",
+        "txt_file": "RegularHexagonalToroid14A_Knot.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 14 faces (type A) (version 3)",
+        "json_file": "RegularHexagonalToroid14A3.json",
+        "txt_file": "RegularHexagonalToroid14A3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 14 faces (type B)",
+        "json_file": "RegularHexagonalToroid14B.json",
+        "txt_file": "RegularHexagonalToroid14B.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 14 faces (type B) (D2 symmetry) (version 1)",
+        "json_file": "RegularHexagonalToroid14B_D2Sym1.json",
+        "txt_file": "RegularHexagonalToroid14B_D2Sym1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 15 faces (type A) (knot form 2)",
+        "json_file": "RegularHexagonalToroid15A_Knot2.json",
+        "txt_file": "RegularHexagonalToroid15A_Knot2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 15 faces (type A) (version 1)",
+        "json_file": "RegularHexagonalToroid15A1.json",
+        "txt_file": "RegularHexagonalToroid15A1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 15 faces (type D) (version 6)",
+        "json_file": "RegularHexagonalToroid15D6.json",
+        "txt_file": "RegularHexagonalToroid15D6.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 24 faces",
+        "json_file": "RegularHexagonalToroid24.json",
+        "txt_file": "RegularHexagonalToroid24.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 8 faces (D2 symmetry) (version 1)",
+        "json_file": "RegularHexagonalToroid8_D2Sym1.json",
+        "txt_file": "RegularHexagonalToroid8_D2Sym1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 8 faces (version 1)",
+        "json_file": "RegularHexagonalToroid8_1.json",
+        "txt_file": "RegularHexagonalToroid8_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 9 faces (type A) (cubic form)",
+        "json_file": "RegularHexagonalToroid9A1.json",
+        "txt_file": "RegularHexagonalToroid9A1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 9 faces (type A) (triangular form)",
+        "json_file": "RegularHexagonalToroid9A2.json",
+        "txt_file": "RegularHexagonalToroid9A2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Hexagonal Toroid with 9 faces (type B)",
+        "json_file": "RegularHexagonalToroid9B.json",
+        "txt_file": "RegularHexagonalToroid9B.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Map {4,6}_10 (Schulte & Wills)",
+        "json_file": "Regular_4_6_10.json",
+        "txt_file": "Regular_4_6_10.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Map {6,4}_10 (Schulte & Wills)",
+        "json_file": "Regular_6_4_10.json",
+        "txt_file": "Regular_6_4_10.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Tetragonal Toroid with 18 faces (type A) (version 1)",
+        "json_file": "RegularTetragonalToroid18A1.json",
+        "txt_file": "RegularTetragonalToroid18A1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Tetragonal Toroid with 18 faces (type A) (version 2)",
+        "json_file": "RegularTetragonalToroid18A2.json",
+        "txt_file": "RegularTetragonalToroid18A2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Tetragonal Toroid with 18 faces (type B) (cubic form)",
+        "json_file": "RegularTetragonalToroid18B2.json",
+        "txt_file": "RegularTetragonalToroid18B2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Tetragonal Toroid with 9 faces",
+        "json_file": "RegularTetragonalToroid9.json",
+        "txt_file": "RegularTetragonalToroid9.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Triangular Toroid with 16 faces",
+        "json_file": "RegularTriangularToroid16.json",
+        "txt_file": "RegularTriangularToroid16.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Triangular Toroid with 18 faces (type A) (triangular form)",
+        "json_file": "RegularTriangularToroid18A1.json",
+        "txt_file": "RegularTriangularToroid18A1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Triangular Toroid with 18 faces (type B)",
+        "json_file": "RegularTriangularToroid18B.json",
+        "txt_file": "RegularTriangularToroid18B.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Triangular Toroid with 20 faces",
+        "json_file": "RegularTriangularToroid20.json",
+        "txt_file": "RegularTriangularToroid20.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Triangular Toroid with 22 faces",
+        "json_file": "RegularTriangularToroid22.json",
+        "txt_file": "RegularTriangularToroid22.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Triangular Toroid with 24 faces (type A) (square form)",
+        "json_file": "RegularTriangularToroid24A1.json",
+        "txt_file": "RegularTriangularToroid24A1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Triangular Toroid with 24 faces (type B)",
+        "json_file": "RegularTriangularToroid24B.json",
+        "txt_file": "RegularTriangularToroid24B.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Regular Triangular Toroid with 24 faces (type C)",
+        "json_file": "RegularTriangularToroid24C.json",
+        "txt_file": "RegularTriangularToroid24C.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Schonhardt Polyhedron",
+        "json_file": "Schonhardt.json",
+        "txt_file": "Schonhardt.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C1 Symmetry (1 of 2)",
+        "json_file": "SimplestC1_1.json",
+        "txt_file": "SimplestC1_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C10v Symmetry (Decagonal Pyramid)",
+        "json_file": "SimplestC10v.json",
+        "txt_file": "SimplestC10v.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C11v Symmetry (Hendecagonal Pyramid)",
+        "json_file": "SimplestC11v.json",
+        "txt_file": "SimplestC11v.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C2 Symmetry",
+        "json_file": "SimplestC2.json",
+        "txt_file": "SimplestC2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C2h Symmetry (1 of 2)",
+        "json_file": "SimplestC2h_1.json",
+        "txt_file": "SimplestC2h_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C2h Symmetry (2 of 2)",
+        "json_file": "SimplestC2h_2.json",
+        "txt_file": "SimplestC2h_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C2v Symmetry (1 of 2)",
+        "json_file": "SimplestC2v_1.json",
+        "txt_file": "SimplestC2v_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C3 Symmetry (1 of 5)",
+        "json_file": "SimplestC3_1.json",
+        "txt_file": "SimplestC3_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C3 Symmetry (2 of 5)",
+        "json_file": "SimplestC3_2.json",
+        "txt_file": "SimplestC3_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C3v Symmetry (1 of 2)",
+        "json_file": "SimplestC3v_1.json",
+        "txt_file": "SimplestC3v_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C4 Symmetry (1 of 5)",
+        "json_file": "SimplestC4_1.json",
+        "txt_file": "SimplestC4_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C4 Symmetry (2 of 5)",
+        "json_file": "SimplestC4_2.json",
+        "txt_file": "SimplestC4_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C4v Symmetry (Square Pyramid)",
+        "json_file": "SimplestC4v.json",
+        "txt_file": "SimplestC4v.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C5v Symmetry (Pentagonal Pyramid)",
+        "json_file": "SimplestC5v.json",
+        "txt_file": "SimplestC5v.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C6v Symmetry (Hexagonal Pyramid)",
+        "json_file": "SimplestC6v.json",
+        "txt_file": "SimplestC6v.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C7v Symmetry (Heptagonal Pyramid)",
+        "json_file": "SimplestC7v.json",
+        "txt_file": "SimplestC7v.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C8v Symmetry (Octagonal Pyramid)",
+        "json_file": "SimplestC8v.json",
+        "txt_file": "SimplestC8v.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with C9v Symmetry (Enneagonal Pyramid)",
+        "json_file": "SimplestC9v.json",
+        "txt_file": "SimplestC9v.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with Ci = S2 Symmetry",
+        "json_file": "SimplestCi.json",
+        "txt_file": "SimplestCi.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with Cs Symmetry (1 of 2)",
+        "json_file": "SimplestCs_1.json",
+        "txt_file": "SimplestCs_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with Cs Symmetry (2 of 2)",
+        "json_file": "SimplestCs_2.json",
+        "txt_file": "SimplestCs_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D10h Symmetry (1 of 2) (Decagonal Dipyramid)",
+        "json_file": "SimplestD10h_1.json",
+        "txt_file": "SimplestD10h_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D2 Symmetry",
+        "json_file": "SimplestD2.json",
+        "txt_file": "SimplestD2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D2h Symmetry",
+        "json_file": "SimplestD2h.json",
+        "txt_file": "SimplestD2h.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D2v Symmetry (1 of 2)",
+        "json_file": "SimplestD2v_1.json",
+        "txt_file": "SimplestD2v_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D3 Symmetry (1 of 2)",
+        "json_file": "SimplestD3_1.json",
+        "txt_file": "SimplestD3_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D3 Symmetry (2 of 2)",
+        "json_file": "SimplestD3_2.json",
+        "txt_file": "SimplestD3_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D3h Symmetry (1 of 2) (Triangular Dipyramid)",
+        "json_file": "SimplestD3h_1.json",
+        "txt_file": "SimplestD3h_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D3v Symmetry (1 of 2)",
+        "json_file": "SimplestD3v_1.json",
+        "txt_file": "SimplestD3v_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D3v Symmetry (2 of 2)",
+        "json_file": "SimplestD3v_2.json",
+        "txt_file": "SimplestD3v_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D4h Symmetry (1 of 2)",
+        "json_file": "SimplestD4h_1.json",
+        "txt_file": "SimplestD4h_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D4h Symmetry (2 of 2)",
+        "json_file": "SimplestD4h_2.json",
+        "txt_file": "SimplestD4h_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D4v Symmetry (2 of 2)",
+        "json_file": "SimplestD4v_2.json",
+        "txt_file": "SimplestD4v_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D5h Symmetry (1 of 2) (Pentagonal Dipyramid)",
+        "json_file": "SimplestD5h_1.json",
+        "txt_file": "SimplestD5h_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D5v Symmetry (2 of 2)",
+        "json_file": "SimplestD5v_2.json",
+        "txt_file": "SimplestD5v_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D6h Symmetry (1 of 2) (Hexagonal Dipyramid)",
+        "json_file": "SimplestD6h_1.json",
+        "txt_file": "SimplestD6h_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D6v Symmetry (2 of 2)",
+        "json_file": "SimplestD6v_2.json",
+        "txt_file": "SimplestD6v_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D7h Symmetry (1 of 2) (Heptagonal Dipyramid)",
+        "json_file": "SimplestD7h_1.json",
+        "txt_file": "SimplestD7h_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D8h Symmetry (1 of 2) (Octagonal Dipyramid)",
+        "json_file": "SimplestD8h_1.json",
+        "txt_file": "SimplestD8h_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with D9h Symmetry (1 of 2) (Enneagonal Dipyramid)",
+        "json_file": "SimplestD9h_1.json",
+        "txt_file": "SimplestD9h_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with S4 Symmetry (1 of 2)",
+        "json_file": "SimplestS4_1.json",
+        "txt_file": "SimplestS4_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with S4 Symmetry (2 of 2)",
+        "json_file": "SimplestS4_2.json",
+        "txt_file": "SimplestS4_2.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with S6 Symmetry (1 of 2)",
+        "json_file": "SimplestS6_1.json",
+        "txt_file": "SimplestS6_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Simplest Canonical Polyhedron with Th Symmetry (1 of 2)",
+        "json_file": "SimplestTh_1.json",
+        "txt_file": "SimplestTh_1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Ditrigonal Dodecacronic Hexecontahedron",
+        "json_file": "SmallDitrigonalDodecacronicHexecontahedron.json",
+        "txt_file": "SmallDitrigonalDodecacronicHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Dodecacronic Hexecontahedron",
+        "json_file": "SmallDodecacronicHexecontahedron.json",
+        "txt_file": "SmallDodecacronicHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Dodecicosacron",
+        "json_file": "SmallDodecicosacron.json",
+        "txt_file": "SmallDodecicosacron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Dodecicosahedron",
+        "json_file": "SmallDodecicosahedron.json",
+        "txt_file": "SmallDodecicosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Hexacronic Icositetrahedron",
+        "json_file": "SmallHexacronicIcositetrahedron.json",
+        "txt_file": "SmallHexacronicIcositetrahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Hexagonal Hexecontahedron",
+        "json_file": "SmallHexagonalHexecontahedron.json",
+        "txt_file": "SmallHexagonalHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Hexagrammic Hexecontahedron",
+        "json_file": "SmallHexagrammicHexecontahedron.json",
+        "txt_file": "SmallHexagrammicHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Icosacronic Hexecontahedron",
+        "json_file": "SmallIcosacronicHexecontahedron.json",
+        "txt_file": "SmallIcosacronicHexecontahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Small Triambic Icosahedron",
+        "json_file": "SmallTriambicIcosahedron.json",
+        "txt_file": "SmallTriambicIcosahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Stella Octangula (Actual)",
+        "json_file": "StellaOctangula1.json",
+        "txt_file": "StellaOctangula1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Stewart's G3",
+        "json_file": "StewartsG3.json",
+        "txt_file": "StewartsG3.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Szilassi Polyhedron (version 1)",
+        "json_file": "Szilassi1.json",
+        "txt_file": "Szilassi1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Tetracontahedron #1 with equal edges",
+        "json_file": "EqualEdgeTetracontahedron1.json",
+        "txt_file": "EqualEdgeTetracontahedron1.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Tetradyakis Hexahedron",
+        "json_file": "TetradyakisHexahedron.json",
+        "txt_file": "TetradyakisHexahedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Tetragonal Trapezohedron",
+        "json_file": "TetragonalTrapezohedron.json",
+        "txt_file": "TetragonalTrapezohedron.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Tetragonal Trapezohedron Toroid",
+        "json_file": "TetragonalTrapezohedronToroid.json",
+        "txt_file": "TetragonalTrapezohedronToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Toroid with regular faces",
+        "json_file": "RegularFaceToroid.json",
+        "txt_file": "RegularFaceToroid.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Triangular Bifrustum",
+        "json_file": "TriangularBifrustum.json",
+        "txt_file": "TriangularBifrustum.txt",
+        "page_url": "",
+        "txt_url": ""
+      },
+      {
+        "name": "Triangular Dipyramid",
+        "json_file": "TriangularDipyramid.json",
+        "txt_file": "TriangularDipyramid.txt",
+        "page_url": "",
+        "txt_url": ""
+      }
+    ]
+  }
+}

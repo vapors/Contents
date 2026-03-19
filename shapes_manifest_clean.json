@@ -1,0 +1,338 @@
+{
+  "categories": {
+    "Platonic Solids": [
+      {
+        "name": "Icosahedron",
+        "json_file": "Icosahedron.json",
+        "txt_file": "Icosahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/Icosahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/Icosahedron.txt",
+        "original_name": "Icosahedron",
+        "original_category": "Platonic"
+      },
+      {
+        "name": "Tetrahedron",
+        "json_file": "Tetrahedron.json",
+        "txt_file": "Tetrahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/Tetrahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/Tetrahedron.txt",
+        "original_name": "Tetrahedron",
+        "original_category": "Platonic"
+      }
+    ],
+    "Kepler-Poinsot Solids": [
+      {
+        "name": "Great Dodecahedron",
+        "json_file": "GreatDodecahedron.json",
+        "txt_file": "GreatDodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/GreatDodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/GreatDodecahedron.txt",
+        "original_name": "Great Dodecahedron",
+        "original_category": "KeplerPoinsot"
+      },
+      {
+        "name": "Great Icosahedron",
+        "json_file": "GreatIcosahedron.json",
+        "txt_file": "GreatIcosahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/GreatIcosahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/GreatIcosahedron.txt",
+        "original_name": "Great Icosahedron",
+        "original_category": "KeplerPoinsot"
+      },
+      {
+        "name": "Small Stellated Dodecahedron",
+        "json_file": "SmallStellatedDodecahedron.json",
+        "txt_file": "SmallStellatedDodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/SmallStellatedDodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/SmallStellatedDodecahedron.txt",
+        "original_name": "Small Stellated Dodecahedron",
+        "original_category": "KeplerPoinsot"
+      }
+    ],
+    "Uniform Polyhedra": [
+      {
+        "name": "Cubohemioctahedron",
+        "json_file": "Cubohemioctahedron.json",
+        "txt_file": "Cubohemioctahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/Cubohemioctahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/Cubohemioctahedron.txt",
+        "original_name": "Cubohemioctahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Great Dodecahemicosahedron",
+        "json_file": "GreatDodecahemicosahedron.json",
+        "txt_file": "GreatDodecahemicosahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/GreatDodecahemicosahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/GreatDodecahemicosahedron.txt",
+        "original_name": "Great Dodecahemicosahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Great Dodecahemidodecahedron",
+        "json_file": "GreatDodecahemidodecahedron.json",
+        "txt_file": "GreatDodecahemidodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/GreatDodecahemidodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/GreatDodecahemidodecahedron.txt",
+        "original_name": "Great Dodecahemidodecahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Great Icosihemidodecahedron",
+        "json_file": "GreatIcosihemidodecahedron.json",
+        "txt_file": "GreatIcosihemidodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/GreatIcosihemidodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/GreatIcosihemidodecahedron.txt",
+        "original_name": "Great Icosihemidodecahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Octahemioctahedron",
+        "json_file": "Octahemioctahedron.json",
+        "txt_file": "Octahemioctahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/Octahemioctahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/Octahemioctahedron.txt",
+        "original_name": "Octahemioctahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Small Dodecahemicosahedron",
+        "json_file": "SmallDodecahemicosahedron.json",
+        "txt_file": "SmallDodecahemicosahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/SmallDodecahemicosahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/SmallDodecahemicosahedron.txt",
+        "original_name": "Small Dodecahemicosahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Small Dodecahemidodecahedron",
+        "json_file": "SmallDodecahemidodecahedron.json",
+        "txt_file": "SmallDodecahemidodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/SmallDodecahemidodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/SmallDodecahemidodecahedron.txt",
+        "original_name": "Small Dodecahemidodecahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Small Icosihemidodecahedron",
+        "json_file": "SmallIcosihemidodecahedron.json",
+        "txt_file": "SmallIcosihemidodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/SmallIcosihemidodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/SmallIcosihemidodecahedron.txt",
+        "original_name": "Small Icosihemidodecahedron",
+        "original_category": "VersiRegular"
+      },
+      {
+        "name": "Tetrahemihexahedron",
+        "json_file": "Tetrahemihexahedron.json",
+        "txt_file": "Tetrahemihexahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/Tetrahemihexahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/Tetrahemihexahedron.txt",
+        "original_name": "Tetrahemihexahedron",
+        "original_category": "VersiRegular"
+      }
+    ],
+    "Archimedean Solids": [
+      {
+        "name": "Elongated Square Gyrobicupola",
+        "json_file": "ElongatedSquareGyrobicupola.json",
+        "txt_file": "ElongatedSquareGyrobicupola.txt",
+        "page_url": "https://dmccooey.com/polyhedra/ElongatedSquareGyrobicupola.html",
+        "txt_url": "https://dmccooey.com/polyhedra/ElongatedSquareGyrobicupola.txt",
+        "original_name": "Elongated Square Gyrobicupola",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Rhombicuboctahedron",
+        "json_file": "Rhombicuboctahedron.json",
+        "txt_file": "Rhombicuboctahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/Rhombicuboctahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/Rhombicuboctahedron.txt",
+        "original_name": "Rhombicuboctahedron",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Snub Cube (dextro)",
+        "json_file": "RsnubCube.json",
+        "txt_file": "RsnubCube.txt",
+        "page_url": "https://dmccooey.com/polyhedra/RsnubCube.html",
+        "txt_url": "https://dmccooey.com/polyhedra/RsnubCube.txt",
+        "original_name": "Snub Cube (dextro)",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Snub Cube (laevo)",
+        "json_file": "LsnubCube.json",
+        "txt_file": "LsnubCube.txt",
+        "page_url": "https://dmccooey.com/polyhedra/LsnubCube.html",
+        "txt_url": "https://dmccooey.com/polyhedra/LsnubCube.txt",
+        "original_name": "Snub Cube (laevo)",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Snub Dodecahedron (dextro)",
+        "json_file": "RsnubDodecahedron.json",
+        "txt_file": "RsnubDodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/RsnubDodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/RsnubDodecahedron.txt",
+        "original_name": "Snub Dodecahedron (dextro)",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Truncated Cuboctahedron",
+        "json_file": "TruncatedCuboctahedron.json",
+        "txt_file": "TruncatedCuboctahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/TruncatedCuboctahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/TruncatedCuboctahedron.txt",
+        "original_name": "Truncated Cuboctahedron",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Truncated Dodecahedron",
+        "json_file": "TruncatedDodecahedron.json",
+        "txt_file": "TruncatedDodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/TruncatedDodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/TruncatedDodecahedron.txt",
+        "original_name": "Truncated Dodecahedron",
+        "original_category": "Archimedean"
+      },
+      {
+        "name": "Truncated Icosidodecahedron",
+        "json_file": "TruncatedIcosidodecahedron.json",
+        "txt_file": "TruncatedIcosidodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/TruncatedIcosidodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/TruncatedIcosidodecahedron.txt",
+        "original_name": "Truncated Icosidodecahedron",
+        "original_category": "Archimedean"
+      }
+    ],
+    "Catalan Solids": [
+      {
+        "name": "Deltoidal Hexecontahedron",
+        "json_file": "DeltoidalHexecontahedron.json",
+        "txt_file": "DeltoidalHexecontahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/DeltoidalHexecontahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/DeltoidalHexecontahedron.txt",
+        "original_name": "Deltoidal Hexecontahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Deltoidal Icositetrahedron",
+        "json_file": "DeltoidalIcositetrahedron.json",
+        "txt_file": "DeltoidalIcositetrahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/DeltoidalIcositetrahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/DeltoidalIcositetrahedron.txt",
+        "original_name": "Deltoidal Icositetrahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Disdyakis Dodecahedron",
+        "json_file": "DisdyakisDodecahedron.json",
+        "txt_file": "DisdyakisDodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/DisdyakisDodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/DisdyakisDodecahedron.txt",
+        "original_name": "Disdyakis Dodecahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Pentagonal Hexecontahedron (dextro)",
+        "json_file": "RpentagonalHexecontahedron.json",
+        "txt_file": "RpentagonalHexecontahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/RpentagonalHexecontahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/RpentagonalHexecontahedron.txt",
+        "original_name": "Pentagonal Hexecontahedron (dextro)",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Pentagonal Hexecontahedron (laevo)",
+        "json_file": "LpentagonalHexecontahedron.json",
+        "txt_file": "LpentagonalHexecontahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/LpentagonalHexecontahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/LpentagonalHexecontahedron.txt",
+        "original_name": "Pentagonal Hexecontahedron (laevo)",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Pentagonal Icositetrahedron (dextro)",
+        "json_file": "RpentagonalIcositetrahedron.json",
+        "txt_file": "RpentagonalIcositetrahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/RpentagonalIcositetrahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/RpentagonalIcositetrahedron.txt",
+        "original_name": "Pentagonal Icositetrahedron (dextro)",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Pentagonal Icositetrahedron (laevo)",
+        "json_file": "LpentagonalIcositetrahedron.json",
+        "txt_file": "LpentagonalIcositetrahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/LpentagonalIcositetrahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/LpentagonalIcositetrahedron.txt",
+        "original_name": "Pentagonal Icositetrahedron (laevo)",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Pentakis Dodecahedron",
+        "json_file": "PentakisDodecahedron.json",
+        "txt_file": "PentakisDodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/PentakisDodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/PentakisDodecahedron.txt",
+        "original_name": "Pentakis Dodecahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Rhombic Dodecahedron",
+        "json_file": "RhombicDodecahedron.json",
+        "txt_file": "RhombicDodecahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/RhombicDodecahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/RhombicDodecahedron.txt",
+        "original_name": "Rhombic Dodecahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Rhombic Triacontahedron",
+        "json_file": "RhombicTriacontahedron.json",
+        "txt_file": "RhombicTriacontahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/RhombicTriacontahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/RhombicTriacontahedron.txt",
+        "original_name": "Rhombic Triacontahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Tetrakis Hexahedron",
+        "json_file": "TetrakisHexahedron.json",
+        "txt_file": "TetrakisHexahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/TetrakisHexahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/TetrakisHexahedron.txt",
+        "original_name": "Tetrakis Hexahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Triakis Icosahedron",
+        "json_file": "TriakisIcosahedron.json",
+        "txt_file": "TriakisIcosahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/TriakisIcosahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/TriakisIcosahedron.txt",
+        "original_name": "Triakis Icosahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Triakis Octahedron",
+        "json_file": "TriakisOctahedron.json",
+        "txt_file": "TriakisOctahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/TriakisOctahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/TriakisOctahedron.txt",
+        "original_name": "Triakis Octahedron",
+        "original_category": "Catalan"
+      },
+      {
+        "name": "Triakis Tetrahedron",
+        "json_file": "TriakisTetrahedron.json",
+        "txt_file": "TriakisTetrahedron.txt",
+        "page_url": "https://dmccooey.com/polyhedra/TriakisTetrahedron.html",
+        "txt_url": "https://dmccooey.com/polyhedra/TriakisTetrahedron.txt",
+        "original_name": "Triakis Tetrahedron",
+        "original_category": "Catalan"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Simplest Canonical Polyhedron with Td Symmetry (Tetrahedron)",
+  "source_txt": "SimplestTd.txt",
+  "constants": {},
+  "vertices": [
+    [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    [
+      -1.0,
+      1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      -1.0,
+      -1.0
+    ]
+  ],
+  "faces": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      0,
+      3
+    ],
+    [
+      2,
+      3,
+      0
+    ],
+    [
+      3,
+      2,
+      1
+    ]
+  ]
+}
